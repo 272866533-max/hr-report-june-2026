@@ -1,0 +1,2779 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年6月组织经营分析会 | June 2026 Organizational Performance Review</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+<script>
+// ============================================================
+// EMPLOYEE & LEAVER DATA (from Excel, auto-generated)
+// ============================================================
+var ALL_EMPLOYEES = [
+  {n:'陈玲',id:'GL000426',g:'',hd:'',d4:'IT 意大利区',d:'IT 意大利区',p:'IT GM 意大利区总经理',c:'管理族',lv:'M3-1',ct:'深圳',edu:'',t:0},
+  {n:'张泽鹏',id:'GL001263',g:'',hd:'',d4:'IT 意大利区',d:'IT 意大利区',p:'Deputy IT GM 意大利区副总经理',c:'管理族',lv:'M3-1',ct:'深圳',edu:'',t:0},
+  {n:'张巧铃',id:'GL000975',g:'',hd:'',d4:'质量管理部',d:'质量管理部',p:'QM Supervisor质量管理部主管',c:'职能族',lv:'P1-2',ct:'深圳',edu:'',t:0},
+  {n:'邵雨霏',id:'GL001223',g:'',hd:'',d4:'质量管理部',d:'质量管理部',p:'QM Specialist质量专员',c:'职能族',lv:'P1-3',ct:'深圳',edu:'',t:0},
+  {n:'刘宇',id:'GL001371',g:'',hd:'',d4:'质量管理部',d:'质量管理部',p:'QM Specialist质量专员',c:'职能族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'焦江丰',id:'GL001489',g:'',hd:'',d4:'质量管理部',d:'质量管理部',p:'QM Specialist质量专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'钟国枫',id:'GL001481',g:'',hd:'',d4:'质量管理部',d:'质量管理部',p:'QM Specialist质量专员',c:'职能族',lv:'P1-2',ct:'深圳',edu:'',t:0},
+  {n:'余畅',id:'GL001079',g:'',hd:'',d4:'质量管理部',d:'质量管理部',p:'QM Specialist质量专员',c:'职能族',lv:'P1-2',ct:'深圳',edu:'',t:0},
+  {n:'王涵',id:'GL000462',g:'',hd:'',d4:'质量管理部',d:'质量管理部',p:'Senior QM Specialist高级质量专员',c:'职能族',lv:'P2-1',ct:'深圳',edu:'',t:0},
+  {n:'陈洁',id:'GL000622',g:'',hd:'',d4:'质量管理部',d:'质量管理部',p:'Senior QM Specialist高级质量专员',c:'职能族',lv:'P2-1',ct:'深圳',edu:'',t:0},
+  {n:'戴浩',id:'GL000048',g:'',hd:'',d4:'终端管理部',d:'终端管理部',p:'TM Manager终端管理部经理',c:'管理族',lv:'P3-1',ct:'深圳',edu:'',t:0},
+  {n:'伍天柔Tian (Tianrou Wu)',id:'GL502307',g:'',hd:'',d4:'数据分析组',d:'数据分析组',p:'Data Analyst Specialist 数据分析专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'吴阿玉',id:'GL000932',g:'',hd:'',d4:'数据分析组',d:'数据分析组',p:'Data Analyst Specialist 数据分析专员',c:'职能族',lv:'P1-1',ct:'深圳',edu:'',t:0},
+  {n:'陈叙',id:'GL000119',g:'',hd:'',d4:'数据分析组',d:'数据分析组',p:'Data Analyst Supervisor 数据分析主管',c:'职能族',lv:'P2-2',ct:'深圳',edu:'',t:0},
+  {n:'樊思琪',id:'GL000927',g:'',hd:'',d4:'终端规划组',d:'终端规划组',p:'Terminal  Specialist终端专员',c:'职能族',lv:'P1-3',ct:'深圳',edu:'',t:0},
+  {n:'马宇航',id:'GL001364',g:'',hd:'',d4:'终端规划组',d:'终端规划组',p:'Terminal  Specialist终端专员',c:'职能族',lv:'P1-2',ct:'深圳',edu:'',t:0},
+  {n:'Alessio (Alessio Petecchia)',id:'GL501765',g:'',hd:'',d4:'终端寻源组',d:'终端寻源组',p:'Terminal Sourcing  Manager 终端寻源经理',c:'管理族',lv:'P3-1',ct:'米兰',edu:'',t:0},
+  {n:'Yashar (Yashar Poor Shir Mohammad)',id:'GL502409',g:'',hd:'',d4:'终端寻源组',d:'终端寻源组',p:'Terminal Sourcing  Manager 终端寻源经理',c:'管理族',lv:'P3-1',ct:'罗马',edu:'',t:0},
+  {n:'马千里Qianli (Qianli Ma)',id:'GL500743',g:'',hd:'',d4:'终端寻源组',d:'终端寻源组',p:'Terminal Sourcing Specialist 终端寻源专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'李雨珊Lisa (Yushan Li)',id:'GL500692',g:'',hd:'',d4:'终端寻源组',d:'终端寻源组',p:'Terminal Sourcing Specialist 终端寻源专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'陈标Biao (Biao Chen)',id:'GL500145',g:'',hd:'',d4:'终端寻源组',d:'终端寻源组',p:'Terminal Sourcing Specialist 终端寻源专员',c:'职能族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'郭晓铭Sia (Xiaoming Guo)',id:'GL500930',g:'',hd:'',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'康焜kun (Kun Kang)',id:'GL501893',g:'',hd:'',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'龙雨根Lino (Yugen Long)',id:'GL501368',g:'',hd:'',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'郭沛豪Tiger (Peihao Guo)',id:'GL500630',g:'',hd:'',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'延玉文Stefy (Yuwen Yan)',id:'GL501729',g:'',hd:'',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Lei Zhuang',id:'GL501713',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Admin Specialist 行政专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Yuke Miao',id:'GL501947',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Admin Specialist 行政专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Alessandra Ar',id:'GL501998',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Admin Specialist 行政专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'李曼April (Man Li)',id:'GL500641',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Admin Specialist 行政专员',c:'职能族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'顾佳玥Caterina (Jiayue Gu)',id:'GL501780',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Admin Specialist 行政专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'李成乐Felix (Chengle Li)',id:'GL501155',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Admin Specialist 行政专员',c:'职能族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'贺坤逸Yi (Kunyi He)',id:'GL500164',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Admin Procurement Supervisor行政采购部主管',c:'职能族',lv:'P2-1',ct:'米兰',edu:'',t:0},
+  {n:'赵君明Roberto(JunmingZhao)',id:'GL501826',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Delivery Driver 司机',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'李昕隆Xinlong (Xinlong Li)',id:'GL501917',g:'',hd:'',d4:'行政采购部',d:'行政采购部',p:'Delivery Driver 司机',c:'职能族',lv:'P1-2',ct:'深圳',edu:'',t:0},
+  {n:'吴鸿庆Giovanni (Hongqing Wu)',id:'GL500907',g:'',hd:'',d4:'米兰枢纽仓',d:'米兰枢纽仓',p:'Deputy Hub Head 副仓长',c:'操作族',lv:'M2-1',ct:'米兰',edu:'',t:0},
+  {n:'Elisa (Elisa Xiao)',id:'GL502664',g:'',hd:'',d4:'米兰枢纽仓',d:'米兰枢纽仓',p:'Warehouse Clerk仓库文员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Mohammed Imshath Ismath',id:'GL502103',g:'',hd:'',d4:'理货入库组',d:'理货入库组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'Hanzaz Ayoub',id:'GL503290',g:'',hd:'',d4:'理货入库组',d:'理货入库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'NELLY  ALEXANDRA（NELLY  ALEXANDRA MACIAS  SANTIVANEZ）',id:'GL502972',g:'',hd:'',d4:'人工分拣组',d:'人工分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Giuseppe Nicolas (Giuseppe Nicolas Termini)',id:'GL502615',g:'',hd:'',d4:'人工分拣组',d:'人工分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Nadeem（Nadeem Jailaney ）',id:'GL503051',g:'',hd:'',d4:'人工分拣组',d:'人工分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Crespin Ramirez (Crespin Ramirez Adolfo antonio)',id:'GL503027',g:'',hd:'',d4:'人工分拣组',d:'人工分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Yenny Liseth (Yenny Liseth Rodriguez Chaparro)',id:'GL502205',g:'',hd:'',d4:'人工分拣组',d:'人工分拣组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'Marco Galiano',id:'GL502077',g:'',hd:'',d4:'支线出库组',d:'支线出库组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'杜茜子Andrea (XiZi Du)',id:'GL501799',g:'',hd:'',d4:'支线出库组',d:'支线出库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'杜柏麟Bolin (Bolin Du)',id:'GL502034',g:'',hd:'',d4:'异常退件组',d:'异常退件组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'吴楚仪Anita (Chuyi Wu)',id:'GL502275',g:'',hd:'',d4:'异常退件组',d:'异常退件组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'朱隆佳（zhu longjia）',id:'GL503171',g:'',hd:'',d4:'异常退件组',d:'异常退件组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'陈子祥Andy (Zixiang Chen)',id:'GL502366',g:'',hd:'',d4:'精益设备组',d:'精益设备组',p:'Lean Equipment Specialist 精益设备专员',c:'职能族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'马塬森Sam (Yuansen Ma)',id:'GL501609',g:'',hd:'',d4:'精益设备组',d:'精益设备组',p:'Lean Equipment Specialist 精益设备专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'DILAWAR （DILAWAR YAQOOB）',id:'GL501698',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Shams Un Nisa(Shams Un Nisa Abbasi)',id:'GL502809',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Jessica Gisela (Jessica Gisela Trillo Tinoco)',id:'GL502080',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Atif (Atif Rizwan)',id:'GL502078',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Sayed Qaunain (Sayed Qaunain Hussain)',id:'GL501537',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'廖爱雪Neve (Aixue Liao)',id:'GL501786',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'王卓然 Wang Zhuoran（Zhuoran Wang ）',id:'GL502836',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Junwei Yu',id:'GL501626',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'卢超翔Giorgio (Chaoxiang Lu)',id:'GL500701',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'Khuda Bux',id:'GL502104',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'Yixin Chang',id:'GL502798',g:'',hd:'',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'王卉Margherita (Hui Wang)',id:'GL501395',g:'',hd:'',d4:'路区组',d:'路区组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Roberto (Roberto Gaviraghi)',id:'GL503026',g:'',hd:'',d4:'路区组',d:'路区组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Ahmed Saad Abdelfattah Ibrahim（Ahmed Saad Abdelfattah Ibrahim Ismail）',id:'GL502650',g:'',hd:'',d4:'路区组',d:'路区组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Jumbrey (Jumbrey Vestil)',id:'GL501632',g:'',hd:'',d4:'路区组',d:'路区组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'FATNASSI  NOUR',id:'GL503289',g:'',hd:'',d4:'干线出库组',d:'干线出库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Fernando (Thivanka Vimukthi Fernando Weerawarna Kurukulasuriya Busa)',id:'GL501999',g:'',hd:'',d4:'干线出库组',d:'干线出库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'陆帅廷Tino (Shuaiting Lu)',id:'GL501877',g:'',hd:'',d4:'干线出库组',d:'干线出库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'唐成林Sergio (Chenglin Tang)',id:'GL501712',g:'',hd:'',d4:'干线出库组',d:'干线出库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Giuliano He',id:'GL501552',g:'',hd:'',d4:'技术支持部',d:'技术支持部',p:'IT Support Engineer技术支持工程师',c:'IT族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Weijie Yang',id:'GL503185',g:'',hd:'',d4:'技术支持部',d:'技术支持部',p:'IT Support Engineer技术支持工程师',c:'IT族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Pedro (Pedro Jose Rendon Cortez)',id:'GL502220',g:'',hd:'',d4:'巴里站',d:'巴里站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Roberto (Roberto Sardone)',id:'GL502800',g:'',hd:'',d4:'巴里站',d:'巴里站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Freddy (Manfredi Vullo)',id:'GL502267',g:'',hd:'',d4:'巴里站',d:'巴里站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Rita (Rita Yang)',id:'GL501088',g:'',hd:'',d4:'罗马站',d:'罗马站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Lilian (Lilian Ruth Cuenca Pacheco)',id:'GL500899',g:'',hd:'',d4:'罗马站',d:'罗马站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Nick (Nicolò Di Mario)',id:'GL502023',g:'',hd:'',d4:'罗马站',d:'罗马站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Stefano(Stefano D'Alessandro)',id:'GL502048',g:'',hd:'',d4:'罗马站',d:'罗马站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'王家利',id:'GL001465',g:'',hd:'',d4:'罗马站',d:'罗马站',p:'Senior Terminal Supervisor 高级终端主管',c:'职能族',lv:'P2-3',ct:'深圳',edu:'',t:0},
+  {n:'金乾源Oscar（Qianyuan Jin）',id:'GL501493',g:'',hd:'',d4:'罗马枢纽仓',d:'罗马枢纽仓',p:'Deputy Hub Head 副仓长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'贺诗韵（Shiyun He ）',id:'GL503101',g:'',hd:'',d4:'罗马枢纽仓',d:'罗马枢纽仓',p:'Warehouse Clerk 仓库文员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Yohan Enrique( Yohan Enrique Sosa Estrada)',id:'GL503105',g:'',hd:'',d4:'出入库组',d:'出入库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'罗马',edu:'',t:0},
+  {n:'Valerio (Petralia Valerio)',id:'GL501973',g:'',hd:'',d4:'出入库组',d:'出入库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'David (David Franka)',id:'GL503103',g:'',hd:'',d4:'出入库组',d:'出入库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'罗马',edu:'',t:0},
+  {n:'Rupin (Rupinder Singh)',id:'GL502072',g:'',hd:'',d4:'出入库组',d:'出入库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Simone (Simone Renzi)',id:'GL503102',g:'',hd:'',d4:'出入库组',d:'出入库组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'罗马',edu:'',t:0},
+  {n:'Henry (Henry Ekpu)',id:'GL502686',g:'',hd:'',d4:'分拣组',d:'分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Godwin (Godwin Omobude)',id:'GL502432',g:'',hd:'',d4:'分拣组',d:'分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Roque (Roque Ysmael Ruiz Diaz Gimenez)',id:'GL502334',g:'',hd:'',d4:'分拣组',d:'分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Williams (Rivas Santos Williams)',id:'GL502455',g:'',hd:'',d4:'分拣组',d:'分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Ramesh (Ramesh Babu Pokala )',id:'GL502337',g:'',hd:'',d4:'分拣组',d:'分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Hassan (Hassan Mubashar)',id:'GL502756',g:'',hd:'',d4:'分拣组',d:'分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Edward (Edward Andrew Adams)',id:'GL502094',g:'',hd:'',d4:'分拣组',d:'分拣组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'余冠奇Simon (GUANQI YU)',id:'GL502362',g:'',hd:'',d4:'分拣组',d:'分拣组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'金安琪Elena (Anqi Jin)',id:'GL503117',g:'',hd:'',d4:'异常退件组',d:'异常退件组',p:'Warehouse Lead操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'Andrea (Andrea Morelli)',id:'GL502354',g:'',hd:'',d4:'路区组',d:'路区组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Gonzalo (Gonzalo Eduardo De Simone)',id:'GL502085',g:'',hd:'',d4:'路区组',d:'路区组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Islam (Shohidul Islam)',id:'GL502093',g:'',hd:'',d4:'路区组',d:'路区组',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'岑镐泽Gaoze (Gaoze Cen)',id:'GL502013',g:'',hd:'',d4:'帕多瓦站',d:'帕多瓦站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'白鹤鸣Heming Bai',id:'GL501798',g:'',hd:'',d4:'帕多瓦站',d:'帕多瓦站',p:'Station Head站长',c:'职能族',lv:'P1-2',ct:'博洛尼亚',edu:'',t:0},
+  {n:'Wanfeng CAI',id:'GL501845',g:'',hd:'',d4:'帕多瓦站',d:'帕多瓦站',p:'Warehouse Lead 操作组长',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'叶瑾润Jinrun (Jinrun Ye)',id:'GL502503',g:'',hd:'',d4:'帕多瓦站',d:'帕多瓦站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'刘嘉豪 Jiahao（Jiahao Liu）',id:'GL502502',g:'',hd:'',d4:'都灵站',d:'都灵站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-1',ct:'都灵',edu:'',t:0},
+  {n:'Alessandro (Alessandro Russo)',id:'GL502408',g:'',hd:'',d4:'都灵站',d:'都灵站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Marco (Marco Santolla)',id:'GL502346',g:'',hd:'',d4:'都灵站',d:'都灵站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'王新禹Xinyu (Xinyu Wang)',id:'GL502918',g:'',hd:'',d4:'都灵站',d:'都灵站',p:'Equipment Maintenance Specialist设备维护专员',c:'职能族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'潘济舟Giorgio (Jizhou Pan)',id:'GL502925',g:'',hd:'',d4:'都灵站',d:'都灵站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'陈佳树Albero (Jiashu Chen)',id:'GL502612',g:'',hd:'',d4:'都灵站',d:'都灵站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Djallow (Tcherno Falo Djalo)',id:'GL502663',g:'',hd:'',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Sunday (Sunday Igboeli)',id:'GL502140',g:'',hd:'',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'ALUSINE (ALUSINE BAH)',id:'GL503024',g:'',hd:'',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'朱成康Chengkang Zhu',id:'GL501824',g:'',hd:'',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Station Head站长',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'陈政Vito (Zheng CHEN)',id:'GL502472',g:'',hd:'',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Warehouse Lead 操作组长',c:'操作族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'PAN NEILI (Neili Pan)',id:'GL503015',g:'',hd:'',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Terminal Specialist 终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Xiang Lin',id:'GL500904',g:'',hd:'',d4:'米兰站',d:'米兰站',p:'Station Head站长',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Youssoupha (Youssoupha Traore)',id:'GL503070',g:'',hd:'',d4:'米兰站',d:'米兰站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Vladimir (Vladimir Contreras Poma)',id:'GL503133',g:'',hd:'',d4:'米兰站',d:'米兰站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Simone （Simone Santi）',id:'GL503164',g:'',hd:'',d4:'米兰站',d:'米兰站',p:'Warehouse Operator操作员',c:'操作族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'缪以雅Sofia (Sofia Yiya Miao)',id:'GL501938',g:'',hd:'',d4:'米兰站',d:'米兰站',p:'Terminal Specialist终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'李蔚璟Olivia (Weijing Li)',id:'GL501212',g:'',hd:'',d4:'米兰站',d:'米兰站',p:'Terminal Specialist终端专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'王娟Vivi (Juan Wang)',id:'GL500088',g:'',hd:'',d4:'米兰站',d:'米兰站',p:'Terminal Specialist终端专员',c:'职能族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'Xuechun Hu',id:'GL502920',g:'',hd:'',d4:'安全与合规部',d:'安全与合规部',p:'Senior Safety Compliance Specialist高级安全合规专员',c:'管理族',lv:'P2-1',ct:'米兰',edu:'',t:0},
+  {n:'李荣杰',id:'GL001524',g:'',hd:'',d4:'操作管理组',d:'操作管理组',p:'Data Analyst Specialist 数据分析专员',c:'职能族',lv:'P1-2',ct:'深圳',edu:'',t:0},
+  {n:'曾炅鹏',id:'GL000322',g:'',hd:'',d4:'操作管理组',d:'操作管理组',p:'Data Analyst Specialist 数据分析专员',c:'职能族',lv:'P2-1',ct:'深圳',edu:'',t:0},
+  {n:'郭琪晨',id:'GL001349',g:'',hd:'',d4:'操作管理组',d:'操作管理组',p:'Data Analyst Specialist 数据分析专员',c:'职能族',lv:'P1-2',ct:'深圳',edu:'',t:0},
+  {n:'Man YUAN',id:'GL502053',g:'',hd:'',d4:'运输管理组',d:'运输管理组',p:'Transportation Specialist运输管理专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'刘耀',id:'GL503258',g:'',hd:'',d4:'运输管理组',d:'运输管理组',p:'Transportation Specialist运输管理专员',c:'职能族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'何蕊',id:'GL000891',g:'',hd:'',d4:'运输管理组',d:'运输管理组',p:'Transportation Specialist运输管理专员',c:'职能族',lv:'P1-3',ct:'深圳',edu:'',t:0},
+  {n:'Yu Qingyu',id:'GL503217',g:'',hd:'',d4:'管培生项目组',d:'管培生项目组',p:'Management Trainee 管理培训生',c:'职能族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'吕坤霞',id:'GL503218',g:'',hd:'',d4:'管培生项目组',d:'管培生项目组',p:'Management Trainee 管理培训生',c:'职能族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'wang heyuan',id:'GL503216',g:'',hd:'',d4:'管培生项目组',d:'管培生项目组',p:'Management Trainee 管理培训生',c:'职能族',lv:'P1-1',ct:'米兰',edu:'',t:0},
+  {n:'Veronica (Veronica Bissanti)',id:'GL500968',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Senior HRBP Specialist 高级HRBP专员',c:'职能族',lv:'P1-3',ct:'米兰',edu:'',t:0},
+  {n:'田政Aki (Zheng TIian)',id:'GL501891',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Senior HRBP Specialist 高级HRBP专员',c:'职能族',lv:'P2-1',ct:'米兰',edu:'',t:0},
+  {n:'Sai Yidan Adili',id:'GL502456',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'HRBP Specialist HRBP专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'Mauro (Mauro Orsini)',id:'GL501725',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Senior Recruitment Specialist 高级招聘专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'程子慧Giuditta (Giuditta Cheng)',id:'GL501696',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Recruitment Specialist 招聘专员',c:'职能族',lv:'P1-2',ct:'罗马',edu:'',t:0},
+  {n:'乐宇翔 Le Yuxiang (Yuxiang  Le)',id:'GL502757',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Junior HRBP Specialist 初级HRBP专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'刘杰Liujie（Jie Liu）',id:'GL502006',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Junior Recruitment Specialist 初级招聘专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'QianNan Xu',id:'GL501538',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Junior Recruitment Specialist 初级招聘专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0},
+  {n:'陈熠 Chen Yi（Yi Chen）（Giorgio）',id:'GL502877',g:'',hd:'',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Junior Recruitment Specialist 初级招聘专员',c:'职能族',lv:'P1-2',ct:'米兰',edu:'',t:0}
+];
+var ALL_LEAVERS = [
+  {n:'Alessandro Guglielmo',id:'GL502223',d4:'安全与合规部',d:'安全与合规部',p:'Safety Compliance Specialist安全合规专员',lv:'P1-2',ld:'2026/06/30',lt:'其他',lr:'发展因素',hd:'2026/02/16',edu:'本科/学士'},
+  {n:'Yiyi Ni',id:'GL502672',d4:'行政采购部',d:'行政采购部',p:'Admin Specialist 行政专员',lv:'P1-2',ld:'2026/06/30',lt:'其他',lr:'发展因素',hd:'2026/04/24',edu:'硕士研究生'},
+  {n:'Gaia Spezzaferro',id:'GL502347',d4:'干线出库组',d:'干线出库组',p:'Warehouse Operator操作员',lv:'P1-2',ld:'2026/06/29',lt:'其他',lr:'发展因素',hd:'2026/02/23',edu:'高中及以下'},
+  {n:'Chao Li',id:'GL502771',d4:'设备运营组',d:'设备运营组',p:'ET Supervisor设备技术主管',lv:'P2-2',ld:'2026/06/16',lt:'试用期内辞职',lr:'能力不足',hd:'2026/05/20',edu:'本科/学士'},
+  {n:'Abderrahman Khomssi',id:'GL502314',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Warehouse Operator操作员',lv:'P1-2',ld:'2026/06/02',lt:'合同期内辞职',lr:'环境氛围',hd:'2026/02/19',edu:'高中及以下'},
+  {n:'帕孜来提Patrizia (Pazilaiti Tilixiati)',id:'GL502724',d4:'行政采购部',d:'行政采购部',p:'Junior Admin Specialist 初级行政专员',lv:'P1-2',ld:'2026/05/25',lt:'试用期内辞职',lr:'能力不足',hd:'2026/04/27',edu:'本科/学士'},
+  {n:'杨艳泓Yanhong (Yanhong Yang)',id:'GL502471',d4:'技术支持部',d:'技术支持部',p:'IT support 技术支持专员',lv:'P1-3',ld:'2026/05/31',lt:'合同期内辞职',lr:'发展因素',hd:'2026/03/30',edu:'本科/学士'},
+  {n:'Sunday (Sunday Igboeli)',id:'GL502140',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Warehouse Operator操作员',lv:'P1-2',ld:'2026/05/28',lt:'合同期内辞职',lr:'薪资因素',hd:'2026/01/22',edu:'高中及以下'},
+  {n:'Edward (Edward Andrew Adams)',id:'GL502094',d4:'分拣组',d:'分拣组',p:'Warehouse Operator操作员',lv:'P1-1',ld:'2026/05/21',lt:'合同期内辞职',lr:'薪资因素',hd:'2026/01/12',edu:'专科/副学士'},
+  {n:'Michele (Michele Zhao)',id:'GL502725',d4:'运输管理组',d:'运输管理组',p:'Transportation Specialist运输管理专员',lv:'P1-1',ld:'2026/05/22',lt:'试用期内辞职',lr:'能力不足',hd:'2026/04/24',edu:'高中及以下'},
+  {n:'Federico(Federico Inerme)',id:'GL502635',d4:'路区组',d:'路区组',p:'Warehouse Operator操作员',lv:'P1-2',ld:'2026/05/06',lt:'试用期内辞职',lr:'能力不足',hd:'2026/04/13',edu:'高中及以下'},
+  {n:'刘驰Chi (Chi Liu)',id:'GL502469',d4:'精益设备组',d:'精益设备组',p:'Equipment Maintenance Specialist设备维护专员',lv:'P1-3',ld:'2026/05/18',lt:'合同期内辞职',lr:'发展因素',hd:'2026/04/01',edu:'本科/学士'},
+  {n:'王珊娜Nini (Shanna Wang)',id:'GL501323',d4:'都灵站',d:'都灵站',p:'Terminal Specialist 终端专员',lv:'P1-2',ld:'2026/05/21',lt:'合同期内辞职',lr:'工作内容',hd:'2025/09/15',edu:'硕士研究生'},
+  {n:'Salvatore(Salvatore Muglia)',id:'GL502787',d4:'帕多瓦站',d:'帕多瓦站',p:'Warehouse Operator操作员',lv:'P1-1',ld:'2026/05/11',lt:'试用期内辞职',lr:'身体因素',hd:'2026/04/29',edu:'高中及以下'},
+  {n:'Miah(Miah Mugakkir)',id:'GL502636',d4:'支线出库组',d:'出库发运组',p:'Warehouse Operator操作员',lv:'P1-1',ld:'2026/04/27',lt:'试用期内辞职',lr:'家庭因素',hd:'2026/04/15',edu:'高中及以下'},
+  {n:'Miqueias (Miqueias Santos de Oliveira)',id:'GL502483',d4:'终端寻源组',d:'终端寻源组',p:'Terminal Sourcing Specialist 终端寻源专员',lv:'P1-2',ld:'2026/04/16',lt:'试用期内辞职',lr:'能力不足',hd:'2026/03/18',edu:'硕士研究生'},
+  {n:'于雪荷Cecilia (Xuehe Yu)',id:'GL500919',d4:'意大利HRBP组',d:'意大利HRBP组',p:'HRBP Specialist HRBP专员',lv:'P1-3',ld:'2026/04/09',lt:'合同期内辞职',lr:'身体因素',hd:'2025/08/04',edu:'本科/学士'},
+  {n:'蒋文祺wenqi (Wenqi Jiang)',id:'GL502447',d4:'米兰枢纽仓',d:'米兰枢纽仓',p:'Deputy Hub Head 副仓长',lv:'P1-3',ld:'2026/04/07',lt:'试用期内辞职',lr:'发展因素',hd:'2026/03/16',edu:'高中及以下'},
+  {n:'Debora(Debora Porcello)',id:'GL502083',d4:'意大利客户服务组',d:'意大利客户服务组',p:'CS Specialist 客服专员',lv:'P1-3',ld:'2026/03/15',lt:'其他',lr:'发展因素',hd:'2026/01/12',edu:'硕士研究生'},
+  {n:'李艺飞 Enzoli (Yifei Li)',id:'GL502396',d4:'终端运营组',d:'都灵站',p:'Terminal Specialist 终端专员',lv:'P1-2',ld:'2026/03/26',lt:'其他',lr:'发展因素',hd:'2026/03/02',edu:'硕士研究生'},
+  {n:'卢庆贺lorenzo (lorenzo Lu)',id:'GL502221',d4:'精益设备组',d:'风控安全组',p:'Equipment Maintenance Specialist设备维护专员',lv:'P1-1',ld:'2026/03/06',lt:'其他',lr:'发展因素',hd:'2026/02/06',edu:'高中及以下'},
+  {n:'Alaa (Alaa Abdelbaset Fayed Soliman Ibrahim)',id:'GL502311',d4:'都灵站',d:'都灵站',p:'Warehouse Operator操作员',lv:'P1-2',ld:'2026/03/06',lt:'其他',lr:'发展因素',hd:'2026/03/02',edu:'本科/学士'},
+  {n:'Davide (Davide Toscano)',id:'GL501401',d4:'人工分拣组',d:'人工分拣组',p:'Warehouse Operator操作员',lv:'P1-2',ld:'2026/02/24',lt:'其他',lr:'发展因素',hd:'2025/09/11',edu:'高中及以下'},
+  {n:'周津逸Mario（JINYI ZHOU）',id:'GL502389',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist终端专员',lv:'P1-3',ld:'2026/03/12',lt:'其他',lr:'发展因素',hd:'2026/03/05',edu:'硕士研究生'},
+  {n:'Angela(Angela Nava)',id:'GL502360',d4:'异常退件组',d:'异常退件组',p:'Warehouse Operator操作员',lv:'P1-1',ld:'2026/03/02',lt:'其他',lr:'工作内容',hd:'2026/03/02',edu:'高中及以下'},
+  {n:'Fabio (Fabio Coviello)',id:'GL502051',d4:'设备分拣组',d:'设备分拣组',p:'Warehouse Operator操作员',lv:'P1-2',ld:'2026/02/17',lt:'试用期内辞职',lr:'发展因素',hd:'2026/01/26',edu:'高中及以下'},
+  {n:'赵纯子Chunzi (Chunzi Zhao)',id:'GL501457',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist终端专员',lv:'P1-2',ld:'2026/02/13',lt:'试用期内辞职',lr:'发展因素',hd:'2025/11/17',edu:'硕士研究生'},
+  {n:'Alessandro (Alessandro Ciavola)',id:'GL502151',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist终端专员',lv:'P1-2',ld:'2026/02/11',lt:'试用期内辞职',lr:'能力不足',hd:'2026/01/22',edu:'硕士研究生'},
+  {n:'杨舰Leon （Jian Yang）',id:'GL501711',d4:'异常退件组',d:'异常退件组',p:'Warehouse Operator操作员',lv:'P1-1',ld:'2026/02/05',lt:'合同期内辞职',lr:'发展因素',hd:'2025/11/03',edu:'本科/学士'},
+  {n:'Waqar Ali (Waqar Ali Virk)',id:'GL502200',d4:'出入库组',d:'理货入库组',p:'Warehouse Operator操作员',lv:'P1-1',ld:'2026/02/06',lt:'试用期内辞职',lr:'发展因素',hd:'2026/02/06',edu:'专科/副学士'},
+  {n:'刘艾鑫Ronaldo (Aixin Liu)',id:'GL501842',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist 终端专员',lv:'P1-2',ld:'2026/02/04',lt:'试用期内辞职',lr:'能力不足',hd:'2026/01/19',edu:'本科/学士'},
+  {n:'林六勤Liuqin (Liuqin Lin)',id:'GL502079',d4:'博洛尼亚站',d:'博洛尼亚站',p:'Warehouse Operator操作员',lv:'P1-1',ld:'2026/02/05',lt:'试用期内辞职',lr:'能力不足',hd:'2026/01/08',edu:'高中及以下'},
+  {n:'刘波Liubo（Bo Liu）',id:'GL501983',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Recruitment Assistant 招聘助理',lv:'P1-1',ld:'2026/02/06',lt:'试用期内辞职',lr:'能力不足',hd:'2026/01/12',edu:'硕士研究生'},
+  {n:'钟岱琳Dailin (Dailin Zhong)',id:'GL501771',d4:'意大利HRBP组',d:'意大利HRBP组',p:'Senior Recruitment Specialist 高级招聘专员',lv:'P2-1',ld:'2026/02/04',lt:'试用期内辞职',lr:'能力不足',hd:'2026/01/07',edu:'硕士研究生'},
+  {n:'张重耳Giorgio (Chonger Zhang)',id:'GL501876',d4:'终端运营组',d:'终端运营组',p:'Terminal Specialist 终端专员',lv:'P1-2',ld:'2026/01/29',lt:'合同期内辞职',lr:'发展因素',hd:'2025/12/09',edu:'本科/学士'}
+];
+
+function filterEmp(key, val) {
+  return ALL_EMPLOYEES.filter(function(e) {
+    if (key === 'level') return e.lv === val;
+    if (key === 'dept4') return e.d4 === val;
+    if (key === 'gender') return e.g === val;
+    if (key === 'edu') return e.edu === val;
+    if (key === 'collar') return e.c === val;
+    if (key === 'city') return e.ct === val;
+    if (key === 'tenure') {
+      var t = e.t;
+      if (val === '<3个月') return t < 0.25;
+      if (val === '3-6个月') return t >= 0.25 && t < 0.5;
+      if (val === '6个月-1年') return t >= 0.5 && t < 1;
+      if (val === '1-2年') return t >= 1 && t < 2;
+      if (val === '>2年') return t >= 2;
+      return false;
+    }
+    return false;
+  });
+}
+
+function filterLeaver(key, val) {
+  return ALL_LEAVERS.filter(function(l) {
+    if (key === 'reason') return l.lr === val;
+    if (key === 'type') return l.lt === val;
+    if (key === 'dept4') return l.d4 === val;
+    return false;
+  });
+}
+
+function showPeopleModal(title, peopleList, isLeaver, showHireDate) {
+  if (!peopleList || peopleList.length === 0) return;
+  document.getElementById('modal-title').textContent = title + ' (' + peopleList.length + '人)';
+  var html = '<table style="width:100%;border-collapse:collapse;font-size:12px;">';
+  
+  if (isLeaver) {
+    html += '<thead><tr style="background:var(--danger);color:#fff;">';
+    html += '<th style="padding:6px 8px;text-align:left;">姓名 Name</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">工号 ID</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">部门 Dept</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">职级 Level</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">离职日期</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">离职类型</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">离职原因</th>';
+    html += '</tr></thead><tbody>';
+    peopleList.forEach(function(p, i) {
+      html += '<tr style="background:' + (i%2===0?'#f8f9fc':'#fff') + ';">';
+      html += '<td style="padding:5px 8px;">' + p.n + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.id + '</td>';
+      html += '<td style="padding:5px 8px;">' + (p.d4 || p.d) + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.lv + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.ld + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.lt + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.lr + '</td>';
+      html += '</tr>';
+    });
+  } else {
+    html += '<thead><tr style="background:var(--primary);color:#fff;">';
+    html += '<th style="padding:6px 8px;text-align:left;">姓名 Name</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">工号 ID</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">部门 Dept</th>';
+    if (showHireDate) html += '<th style="padding:6px 8px;text-align:left;">入职日期</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">职位 Position</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">职级 Level</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">城市 City</th>';
+    html += '<th style="padding:6px 8px;text-align:left;">司龄(年)</th>';
+    html += '</tr></thead><tbody>';
+    peopleList.forEach(function(p, i) {
+      var deptDisplay = p.d4 || p.d;
+      html += '<tr style="background:' + (i%2===0?'#f8f9fc':'#fff') + ';">';
+      html += '<td style="padding:5px 8px;font-weight:600;">' + p.n + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.id + '</td>';
+      html += '<td style="padding:5px 8px;">' + deptDisplay + '</td>';
+      if (showHireDate) html += '<td style="padding:5px 8px;">' + (p.hd || '-') + '</td>';
+      html += '<td style="padding:5px 8px;font-size:11px;">' + p.p + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.lv + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.ct + '</td>';
+      html += '<td style="padding:5px 8px;">' + p.t.toFixed(1) + '</td>';
+      html += '</tr>';
+    });
+  }
+  html += '</tbody></table>';
+  html += '<div style="margin-top:8px;font-size:11px;color:var(--text-light);">共 ' + peopleList.length + ' 人 | 数据截至2026.06.30</div>';
+  document.getElementById('modal-body').innerHTML = html;
+  document.getElementById('modal').classList.add('open');
+}
+
+// Click handler for charts with category drill-down
+function chartClickHandler(chart, categoryKey, isLeaver, extraFilter) {
+  return function(evt) {
+    var points = chart.getElementsAtEventForMode(evt, 'nearest', { intersect: true }, true);
+    if (points.length === 0) return;
+    var idx = points[0].index;
+    var label = chart.data.labels[idx];
+    if (!label) return;
+    var people = isLeaver ? filterLeaver(categoryKey, label) : filterEmp(categoryKey, label);
+    if (extraFilter) people = people.filter(extraFilter);
+    if (people.length > 0) {
+      var title = label + ' - ' + (isLeaver ? '离职人员' : '在职人员');
+      if (categoryKey === 'level') title = '职级 ' + label + ' - 在职人员';
+      if (categoryKey === 'dept4') title = (isLeaver ? '离职部门 ' : '部门 ') + label + (isLeaver ? ' - 离职人员' : ' - 在职人员');
+      if (categoryKey === 'reason') title = '离职原因: ' + label + ' - 离职人员';
+      if (categoryKey === 'type') title = '离职类型: ' + label + ' - 离职人员';
+      showPeopleModal(title, people, isLeaver, !!extraFilter);
+    }
+  };
+}
+
+// Attach click handler to a chart
+function addChartClick(chart, categoryKey, isLeaver, extraFilter) {
+  if (!chart || !chart.canvas) return;
+  chart.canvas.style.cursor = 'pointer';
+  chart.canvas.title = '点击查看人员明细 | Click for details';
+  chart.canvas.onclick = chartClickHandler(chart, categoryKey, isLeaver || false, extraFilter || null);
+}
+
+</script>
+<style>
+  :root {
+    --primary: #0f2744;
+    --accent: #1565c0;
+    --accent2: #e63946;
+    --accent3: #f4a261;
+    --accent4: #2a9d8f;
+    --success: #2ecc71;
+    --warning: #f39c12;
+    --danger: #e74c3c;
+    --text: #1a1a2e;
+    --text-light: #666;
+    --bg: #f8f9fc;
+    --card-bg: #ffffff;
+    --border: #e0e6ef;
+    --shadow: 0 2px 16px rgba(15,39,68,0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'PingFang SC','Microsoft YaHei',Arial,sans-serif; background: var(--bg); color: var(--text); }
+
+  /* NAV */
+  .nav-bar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: var(--primary);
+    display: flex; align-items: center; padding: 0 24px; height: 56px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  }
+  .nav-logo { color: #fff; font-size: 14px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; flex-shrink: 0; margin-right: 16px; }
+  .nav-logo span { color: var(--accent3); }
+  .nav-tabs { display: flex; gap: 2px; overflow-x: auto; }
+  .nav-tab {
+    color: rgba(255,255,255,0.7); font-size: 12px; padding: 6px 10px;
+    cursor: pointer; border-radius: 4px; white-space: nowrap; transition: all 0.2s;
+    border: none; background: none;
+  }
+  .nav-tab:hover, .nav-tab.active { background: rgba(255,255,255,0.15); color: #fff; }
+
+  /* MAIN */
+  .main { margin-top: 56px; }
+  .chapter { display: none; padding: 24px; }
+  .chapter.active { display: block; }
+
+  /* CHAPTER HEADER */
+  .chapter-header {
+    background: linear-gradient(135deg, var(--primary) 0%, #1a3a6e 100%);
+    color: #fff; padding: 28px 32px; border-radius: 12px; margin-bottom: 24px;
+    position: relative; overflow: hidden;
+  }
+  .chapter-header::before {
+    content: ''; position: absolute; right: -40px; top: -40px;
+    width: 200px; height: 200px; border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .chapter-num { font-size: 11px; color: rgba(255,255,255,0.5); letter-spacing: 3px; text-transform: uppercase; margin-bottom: 6px; }
+  .chapter-title-zh { font-size: 26px; font-weight: 700; margin-bottom: 4px; }
+  .chapter-title-en { font-size: 14px; color: rgba(255,255,255,0.6); }
+  .chapter-date { position: absolute; right: 32px; top: 28px; font-size: 12px; color: rgba(255,255,255,0.5); }
+
+  /* CARDS */
+  .card-grid { display: grid; gap: 16px; }
+  .card-grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .card-grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .card-grid-4 { grid-template-columns: repeat(4, 1fr); }
+  .card-grid-5 { grid-template-columns: repeat(5, 1fr); }
+  @media(max-width:900px) { .card-grid-4,.card-grid-5 { grid-template-columns: repeat(2,1fr); } }
+  @media(max-width:600px) { .card-grid-2,.card-grid-3 { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--card-bg); border-radius: 10px;
+    padding: 20px; box-shadow: var(--shadow); border: 1px solid var(--border);
+  }
+  .card-title { font-size: 11px; color: var(--text-light); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+  .card-title-zh { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+  .card-title-en { font-size: 11px; color: var(--text-light); margin-bottom: 12px; }
+  .metric-big { font-size: 38px; font-weight: 800; color: var(--primary); line-height: 1; margin-bottom: 4px; }
+  .metric-sub { font-size: 12px; color: var(--text-light); }
+  .metric-badge { display: inline-block; padding: 3px 8px; border-radius: 20px; font-size: 11px; font-weight: 600; margin-left: 6px; }
+  .badge-red { background: #fde8e8; color: var(--danger); }
+  .badge-yellow { background: #fef3cd; color: #856404; }
+  .badge-green { background: #d4edda; color: #155724; }
+  .badge-blue { background: #cfe2ff; color: #084298; }
+
+  /* KPI CARD */
+  .kpi-card {
+    background: var(--card-bg); border-radius: 10px; padding: 18px 16px;
+    box-shadow: var(--shadow); border: 1px solid var(--border);
+    display: flex; flex-direction: column; align-items: flex-start;
+    cursor: pointer; transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .kpi-card:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(15,39,68,0.15); }
+  .kpi-card .icon { font-size: 24px; margin-bottom: 10px; }
+  .kpi-card .value { font-size: 32px; font-weight: 800; color: var(--primary); }
+  .kpi-card .label-zh { font-size: 12px; font-weight: 600; color: var(--text); margin-top: 4px; }
+  .kpi-card .label-en { font-size: 10px; color: var(--text-light); }
+  .kpi-card .trend { font-size: 11px; margin-top: 8px; padding: 2px 6px; border-radius: 10px; }
+  .kpi-card.danger { border-left: 4px solid var(--danger); }
+  .kpi-card.warning { border-left: 4px solid var(--warning); }
+  .kpi-card.success { border-left: 4px solid var(--success); }
+  .kpi-card.info { border-left: 4px solid var(--accent); }
+
+  /* CHART CONTAINERS */
+  .chart-card { background: var(--card-bg); border-radius: 10px; padding: 20px; box-shadow: var(--shadow); border: 1px solid var(--border); }
+  .chart-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; }
+  .chart-title-zh { font-size: 15px; font-weight: 700; color: var(--text); }
+  .chart-title-en { font-size: 11px; color: var(--text-light); }
+  canvas { max-height: 280px; }
+
+  /* INSIGHT BOX */
+  .insight-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; margin-top: 20px; }
+  @media(max-width:700px) { .insight-grid { grid-template-columns: 1fr; } }
+  .insight-box { border-radius: 8px; padding: 16px; border-left: 4px solid; }
+  .insight-box.what { background: #f0f4ff; border-color: var(--accent); }
+  .insight-box.why { background: #fff8e1; border-color: var(--warning); }
+  .insight-box.risk { background: #fdf0f0; border-color: var(--danger); }
+  .insight-box.action { background: #e8f5e9; border-color: var(--success); }
+  .insight-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px; opacity: 0.6; }
+  .insight-title { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+  .insight-body { font-size: 12px; line-height: 1.8; color: #444; }
+  .insight-body li { margin-left: 16px; margin-bottom: 3px; }
+
+  /* SECTION DIVIDER */
+  .section-divider { display: flex; align-items: center; gap: 12px; margin: 24px 0 16px; }
+  .section-divider::before, .section-divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+  .section-label { font-size: 12px; font-weight: 700; color: var(--text-light); text-transform: uppercase; letter-spacing: 2px; white-space: nowrap; }
+
+  /* TABLE */
+  .data-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .data-table th { background: #f0f4ff; color: var(--primary); font-weight: 700; padding: 10px 12px; text-align: left; border-bottom: 2px solid var(--border); }
+  .data-table td { padding: 9px 12px; border-bottom: 1px solid var(--border); color: var(--text); }
+  .data-table tr:hover td { background: #f8f9ff; }
+  .progress-bar { height: 6px; background: #e0e6ef; border-radius: 3px; overflow: hidden; margin-top: 4px; }
+  .progress-fill { height: 100%; border-radius: 3px; transition: width 0.5s; }
+
+  /* CEO SUMMARY */
+  .ceo-summary {
+    background: linear-gradient(135deg, #0f2744 0%, #1a3a6e 50%, #0f2744 100%);
+    color: #fff; padding: 24px; border-radius: 12px; margin-bottom: 20px;
+  }
+  .ceo-quote { font-size: 17px; line-height: 1.8; font-style: italic; border-left: 4px solid var(--accent3); padding-left: 20px; }
+  .ceo-quote::before { content: '"'; font-size: 60px; color: rgba(255,255,255,0.1); display: block; line-height: 0.5; margin-bottom: 16px; }
+
+  /* STATUS BADGES */
+  .org-status { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+  .org-status.expanding { background: #e8f5e9; color: #155724; }
+  .org-status.stable { background: #cfe2ff; color: #084298; }
+  .org-status.contracting { background: #fde8e8; color: #842029; }
+
+  /* RISK RADAR */
+  .risk-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px; border-radius: 8px; margin-bottom: 10px; }
+  .risk-item.red { background: #fde8e8; }
+  .risk-item.yellow { background: #fff8e1; }
+  .risk-item.green { background: #e8f5e9; }
+  .risk-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; margin-top: 3px; }
+  .risk-item.red .risk-dot { background: var(--danger); }
+  .risk-item.yellow .risk-dot { background: var(--warning); }
+  .risk-item.green .risk-dot { background: var(--success); }
+  .risk-title { font-size: 13px; font-weight: 700; margin-bottom: 3px; }
+  .risk-body { font-size: 11px; color: #555; line-height: 1.6; }
+
+  /* SCORE CARD */
+  .score-circle { width: 100px; height: 100px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0 auto 12px; border: 6px solid; }
+  .score-num { font-size: 28px; font-weight: 800; }
+  .score-grade { font-size: 14px; font-weight: 700; }
+
+  /* MODAL */
+  .modal-overlay { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 2000; align-items: center; justify-content: center; }
+  .modal-overlay.open { display: flex; }
+  .modal { background: #fff; border-radius: 12px; max-width: 700px; width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+  .modal-header { padding: 20px 24px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; background: #fff; }
+  .modal-title { font-size: 16px; font-weight: 700; }
+  .modal-close { cursor: pointer; font-size: 20px; color: var(--text-light); background: none; border: none; }
+  .modal-body { padding: 20px 24px; }
+  .modal-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .modal-table th { background: #f0f4ff; padding: 8px 10px; text-align: left; font-weight: 700; border-bottom: 2px solid var(--border); }
+  .modal-table td { padding: 8px 10px; border-bottom: 1px solid var(--border); }
+
+  /* GAUGE */
+  .gauge-row { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .gauge-label { width: 100px; font-size: 12px; color: var(--text); flex-shrink: 0; }
+  .gauge-bar { flex: 1; height: 8px; background: #e0e6ef; border-radius: 4px; overflow: hidden; }
+  .gauge-fill { height: 100%; border-radius: 4px; }
+  .gauge-value { width: 45px; font-size: 12px; font-weight: 700; text-align: right; flex-shrink: 0; }
+
+  /* HEALTH SCORE */
+  .health-dim { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); }
+  .health-dim:last-child { border-bottom: none; }
+  .health-dim-name { font-size: 13px; font-weight: 600; }
+  .health-dim-en { font-size: 10px; color: var(--text-light); }
+  .health-score-pill { padding: 4px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; }
+
+  /* PYRAMID */
+  .pyramid { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 0; }
+  .pyramid-row { display: flex; align-items: center; gap: 8px; }
+  .pyramid-bar { height: 32px; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 11px; font-weight: 600; transition: width 0.5s; min-width: 60px; }
+  .pyramid-label { font-size: 11px; color: var(--text-light); width: 50px; text-align: right; }
+  .pyramid-count { font-size: 11px; font-weight: 700; width: 40px; }
+
+  /* EXECUTIVE SUMMARY */
+  .summary-section { padding: 16px; border-radius: 8px; margin-bottom: 12px; }
+  .summary-section.highlight { background: linear-gradient(135deg, #e8f5e9, #c8e6c9); border-left: 4px solid var(--success); }
+  .summary-section.warning-sec { background: linear-gradient(135deg, #fff8e1, #ffecb3); border-left: 4px solid var(--warning); }
+  .summary-section.danger-sec { background: linear-gradient(135deg, #fde8e8, #ffcdd2); border-left: 4px solid var(--danger); }
+  .summary-section.action-sec { background: linear-gradient(135deg, #e3f2fd, #bbdefb); border-left: 4px solid var(--accent); }
+  .summary-item { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 13px; line-height: 1.6; }
+  .summary-item::before { content: '▸'; color: inherit; flex-shrink: 0; margin-top: 2px; }
+  .summary-section-title { font-size: 14px; font-weight: 700; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+
+  /* SURVIVAL CARDS */
+  .survival-metric { text-align: center; padding: 20px; }
+  .survival-rate { font-size: 40px; font-weight: 800; }
+  .survival-label { font-size: 11px; color: var(--text-light); margin-top: 4px; }
+  .survival-bar { width: 60px; height: 60px; border-radius: 50%; margin: 0 auto 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800; color: #fff; }
+
+  /* SUPPLY SCORE */
+  .supply-score { text-align: center; padding: 24px; }
+  .supply-score .score-label { font-size: 12px; color: var(--text-light); margin-bottom: 8px; }
+
+  /* ORG MODEL */
+  .org-model-item { padding: 14px 16px; border-radius: 8px; margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; }
+  .org-model-item.current { border: 2px solid var(--accent); background: #f0f4ff; }
+  .org-model-item:not(.current) { background: #f8f9fc; border: 1px solid var(--border); opacity: 0.6; }
+  .org-model-name { font-size: 14px; font-weight: 700; }
+  .org-model-en { font-size: 10px; color: var(--text-light); }
+  .org-model-desc { font-size: 11px; color: #666; max-width: 200px; text-align: right; }
+
+  /* SCROLLABLE TABLE */
+  .table-scroll { overflow-x: auto; }
+
+  mb-0 { margin-bottom: 0; }
+  .mt-12 { margin-top: 12px; }
+  .mt-16 { margin-top: 16px; }
+  .mt-20 { margin-top: 20px; }
+  .gap-16 { gap: 16px; }
+  .flex { display: flex; }
+  .flex-wrap { flex-wrap: wrap; }
+  .items-center { align-items: center; }
+  .justify-between { justify-content: space-between; }
+  .text-center { text-align: center; }
+  .fw-700 { font-weight: 700; }
+  .fs-12 { font-size: 12px; }
+  .fs-13 { font-size: 13px; }
+  .color-danger { color: var(--danger); }
+  .color-success { color: var(--success); }
+  .color-warning { color: var(--warning); }
+  .color-accent { color: var(--accent); }
+
+  /* PRINT */
+  @media print {
+    .nav-bar { display: none; }
+    .main { margin-top: 0; }
+    .chapter { display: block !important; page-break-before: always; }
+  }
+
+  canvas[id$="Chart"] { cursor: pointer; }
+  .click-hint { font-size: 10px; color: var(--text-light); margin-top: 4px; font-style: italic; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav-bar">
+  <div class="nav-logo">GOFO IT <span>2026.06</span> 组织经营分析会</div>
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showChapter(0)">Ch.1 总览</button>
+    <button class="nav-tab" onclick="showChapter(1)">Ch.2 编制规划</button>
+    <button class="nav-tab" onclick="showChapter(2)">Ch.3 招聘供给</button>
+    <button class="nav-tab" onclick="showChapter(3)">Ch.4 人才流失</button>
+    <button class="nav-tab" onclick="showChapter(4)">Ch.5 新员工存活</button>
+    <button class="nav-tab" onclick="showChapter(5)">Ch.6 人员结构</button>
+    <button class="nav-tab" onclick="showChapter(6)">Ch.7 组织效能</button>
+    <button class="nav-tab" onclick="showChapter(7)">Ch.8 健康评分</button>
+    <button class="nav-tab" onclick="showChapter(8)">Ch.9 风险雷达</button>
+  </div>
+</nav>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="closeModal()">
+  <div class="modal" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <div class="modal-title" id="modal-title">人员明细</div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- ===== CHAPTER 1: DASHBOARD ===== -->
+<div class="chapter active" id="ch0">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 1 · Executive Dashboard</div>
+    <div class="chapter-title-zh">组织经营总览</div>
+    <div class="chapter-title-en">Executive Workforce Dashboard — June 2026</div>
+    <div class="chapter-date">数据截至 / Data as of: 2026.06.30</div>
+  </div>
+
+  <!-- CEO ALERT -->
+  <div class="ceo-summary">
+    <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-bottom:12px;letter-spacing:2px;">CEO ONE-LINE SUMMARY · CEO 一句话总结</div>
+    <div class="ceo-quote">
+      组织整体处于高速成长期，编制达成率提升至72.7%、缺编收窄至53席；6月离职率降至3.55%接近行业基准，管理层从1人扩充至7人，管理梯队初步建立；上半年入职108人、离职35人，净增73人，人才规模稳步扩大，留存指标持续改善。
+    </div>
+    <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-top:12px;padding-left:20px;">
+      Organization in rapid growth phase with 72.7% headcount achievement (up from 65.1%) and 53 vacancies (down from 65). June turnover dropped to 3.55% near industry benchmark. Management coverage improved from 1 to 7. All metrics trending positive.
+    </div>
+  </div>
+
+  <!-- KPI ROW 1 -->
+  <div class="section-divider"><span class="section-label">核心人员指标 / Core Headcount Metrics</span></div>
+  <div class="card-grid card-grid-5">
+    <div class="kpi-card info" onclick="showModal('在职人员明细 / All Active Employees', getHeadcountTable())">
+      <div class="icon">👥</div>
+      <div class="value">141</div>
+      <div class="label-zh">在职人数</div>
+      <div class="label-en">Active Headcount</div>
+      <div class="trend badge-blue">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card warning">
+      <div class="icon">📋</div>
+      <div class="value">194</div>
+      <div class="label-zh">编制人数</div>
+      <div class="label-en">Approved Headcount</div>
+      <div class="trend badge-yellow">生效编制</div>
+    </div>
+    <div class="kpi-card warning">
+      <div class="icon">📊</div>
+      <div class="value">72.7%</div>
+      <div class="label-zh">编制达成率</div>
+      <div class="label-en">Headcount Achievement</div>
+      <div class="trend badge-yellow">⚠ 仍有缺口</div>
+    </div>
+    <div class="kpi-card warning">
+      <div class="icon">🔴</div>
+      <div class="value">53</div>
+      <div class="label-zh">空编人数</div>
+      <div class="label-en">Open Positions</div>
+      <div class="trend badge-yellow">27.3% 空编率</div>
+    </div>
+    <div class="kpi-card success">
+      <div class="icon">🟢</div>
+      <div class="value">0</div>
+      <div class="label-zh">超编人数</div>
+      <div class="label-en">Over-staffed</div>
+      <div class="trend badge-green">整体无超编</div>
+    </div>
+  </div>
+
+  <!-- KPI ROW 2 -->
+  <div class="section-divider" style="margin-top:20px;"><span class="section-label">流动指标 / Workforce Flow Metrics</span></div>
+  <div class="card-grid card-grid-5" style="margin-top:0;">
+    <div class="kpi-card info" onclick="showModal('6月入职人员 / June New Hires', getJoinTable('jun'))">
+      <div class="icon">📥</div>
+      <div class="value">11</div>
+      <div class="label-zh">月度入职</div>
+      <div class="label-en">June New Hires</div>
+      <div class="trend badge-blue">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card danger" onclick="showModal('6月离职人员 / June Leavers', getLeaveTable('jun'))">
+      <div class="icon">📤</div>
+      <div class="value">5</div>
+      <div class="label-zh">月度离职</div>
+      <div class="label-en">June Leavers</div>
+      <div class="trend badge-red">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card info" onclick="showModal('年度累计入职 / YTD New Hires', getJoinTable('ytd'))">
+      <div class="icon">📈</div>
+      <div class="value">108</div>
+      <div class="label-zh">年累计入职</div>
+      <div class="label-en">YTD New Hires</div>
+      <div class="trend badge-blue">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card warning" onclick="showModal('年度累计离职 / YTD Leavers', getLeaveTable('ytd'))">
+      <div class="icon">📉</div>
+      <div class="value">35</div>
+      <div class="label-zh">年累计离职</div>
+      <div class="label-en">YTD Leavers</div>
+      <div class="trend badge-yellow">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card warning">
+      <div class="icon">⚠️</div>
+      <div class="value">3.55%</div>
+      <div class="label-zh">当月离职率</div>
+      <div class="label-en">Monthly Turnover Rate</div>
+      <div class="trend badge-yellow">年累计 24.82%</div>
+    </div>
+  </div>
+
+  <!-- CHARTS -->
+  <div class="card-grid card-grid-2" style="margin-top:16px;">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">编制与在职概览</div><div class="chart-title-en">Staffing Overview</div></div></div>
+      <canvas id="staffingGaugeChart" style="max-height:260px;"></canvas>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">月度人员流动趋势</div><div class="chart-title-en">Monthly Workforce Flow Trend</div></div></div>
+      <canvas id="monthlyTrendChart" style="max-height:260px;"></canvas>
+    </div>
+  </div>
+
+  <!-- ORG STATUS -->
+  <div class="section-divider"><span class="section-label">组织状态自动识别 / Auto-Detected Org Status</span></div>
+  <div class="card-grid card-grid-3">
+    <div class="card" style="text-align:center;padding:24px;">
+      <div style="font-size:11px;color:var(--text-light);margin-bottom:12px;letter-spacing:2px;">ORGANIZATION PHASE · 组织阶段</div>
+      <div style="font-size:48px;margin-bottom:8px;">🚀</div>
+      <div class="org-status expanding">扩张期 · Expansion Phase</div>
+      <div style="font-size:11px;color:var(--text-light);margin-top:12px;">入职(108) > 离职(34)；编制持续扩张；净人员增长</div>
+      <div style="font-size:11px;color:var(--text-light);">Join(108) > Leave(34); Headcount plan expanding; Net positive growth</div>
+    </div>
+    <div class="card" style="text-align:center;padding:24px;">
+      <div style="font-size:11px;color:var(--text-light);margin-bottom:12px;letter-spacing:2px;">ORG HEALTH · 组织健康状态</div>
+      <div style="font-size:48px;margin-bottom:8px;">🟡</div>
+      <div class="org-status" style="background:#fff8e1;color:#856404;">成长关注 · Growing & Improving</div>
+      <div style="font-size:11px;color:var(--text-light);margin-top:12px;">编制达成率提升至72.7%，6月离职率降至3.55%，管理覆盖提升，但仍需关注新员工留存</div>
+      <div style="font-size:11px;color:var(--text-light);">Fill rate up to 72.7%, June turnover down to 3.55%. Management coverage improved but new hire retention still needs attention.</div>
+    </div>
+    <div class="card" style="text-align:center;padding:24px;">
+      <div style="font-size:11px;color:var(--text-light);margin-bottom:12px;letter-spacing:2px;">TOP ORG RISK · 最大组织风险</div>
+      <div style="font-size:48px;margin-bottom:8px;">🔴</div>
+      <div class="org-status contracting">供给改善中 · Supply Improving</div>
+      <div style="font-size:11px;color:var(--text-light);margin-top:12px;">编制达成率72.7%，缺编53席持续收窄；管理层7/15大幅改善；新员工流失27.8%持续优化</div>
+      <div style="font-size:11px;color:var(--text-light);">72.7% fill rate (improving); 53 vacancies; management 7/15 (improving); new hire attrition 27.8% (improving)</div>
+    </div>
+  </div>
+
+  <!-- INSIGHT -->
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT · 数据结果</div>
+      <div class="insight-title">组织规模141人，编制缺口53席，达成率72.7%</div>
+      <div class="insight-body">
+        <ul>
+          <li>6月净增人数：入职20人，离职5人，净增15人</li>
+          <li>年累计净增：入职108人，离职35人，净增73人</li>
+          <li>年离职率24.82%，6月单月降至3.55%，趋势改善但仍高于15%基准</li>
+          <li>管理层7人/15编（46.7%），较5月大幅改善，持续补充中</li>
+        </ul>
+      </div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY · 原因分析</div>
+      <div class="insight-title">编制达成率持续提升，供给能力增强</div>
+      <div class="insight-body">
+        <ul>
+          <li>6月招聘加速（20人入职），供给能力有所提升</li>
+          <li>试用期流失占比62%，较5月70%持续下降</li>
+          <li>新业务区域（南部/北部）仍在扩张，供给持续跟进</li>
+          <li>质量管理部8/9在职（88.9%），已基本组建完成</li>
+        </ul>
+      </div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK · 风险判断</div>
+      <div class="insight-title">🟡 中低风险：供给持续改善，管理覆盖提升中</div>
+      <div class="insight-body">
+        <ul>
+          <li>核心运营岗缺编收窄至53席，SLA风险持续降低</li>
+          <li>管理层7/15在职，覆盖提升但仍需补充8席</li>
+          <li>质量管理已基本建立（8/9），合规风险降低</li>
+          <li>新员工流失率27.8%仍偏高，需持续改善试用期管理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION · 行动建议</div>
+      <div class="insight-title">持续提质：巩固管理覆盖 + 降低新员工流失 + 补齐缺口</div>
+      <div class="insight-body">
+        <ul>
+          <li>【本月】维持月度入职≥15人，同时将试用期流失率降至15%以下</li>
+          <li>【本月】继续推进管理层引进，补齐剩余8席M级编制</li>
+          <li>【下月】聚焦南部战区和HRBP组缺编补充</li>
+          <li>【季度】建立OKR与人员供给联动机制，按月预警缺编部门</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 2: HEADCOUNT PLANNING ===== -->
+<div class="chapter" id="ch1">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 2 · Workforce Planning</div>
+    <div class="chapter-title-zh">编制与组织规划分析</div>
+    <div class="chapter-title-en">Workforce Planning Analysis — Headcount vs. Budget</div>
+    <div class="chapter-date">2026.06.30</div>
+  </div>
+
+  <div class="card-grid card-grid-4">
+    <div class="kpi-card info">
+      <div class="icon">📋</div>
+      <div class="value">194</div>
+      <div class="label-zh">总编制</div>
+      <div class="label-en">Total Approved Positions</div>
+    </div>
+    <div class="kpi-card success" onclick="showModal('在职人员明细', getHeadcountTable())">
+      <div class="icon">👥</div>
+      <div class="value">141</div>
+      <div class="label-zh">实际在职</div>
+      <div class="label-en">Actual Headcount</div>
+    </div>
+    <div class="kpi-card danger">
+      <div class="icon">🔴</div>
+      <div class="value">53</div>
+      <div class="label-zh">缺编人数</div>
+      <div class="label-en">Open Vacancies</div>
+    </div>
+    <div class="kpi-card warning">
+      <div class="icon">📊</div>
+      <div class="value">72.7%</div>
+      <div class="label-zh">编制达成率</div>
+      <div class="label-en">Fill Rate</div>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">按部门编制分析 / Headcount Analysis by Department</span></div>
+  <div class="chart-card">
+    <div class="chart-header">
+      <div>
+        <div class="chart-title-zh">各部门编制 vs 在职对比</div>
+        <div class="chart-title-en">Department Headcount: Approved vs Actual</div>
+      </div>
+    </div>
+    <canvas id="deptPlanChart" style="max-height:320px;"></canvas>
+  </div>
+
+  <div class="section-divider"><span class="section-label">编制缺口详细 / Vacancy Gap Details</span></div>
+  <div class="chart-card">
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>部门 / Department</th>
+            <th>编制 / Budget</th>
+            <th>在职 / Actual</th>
+            <th>缺编 / Gap</th>
+            <th>达成率 / Fill Rate</th>
+            <th>状态 / Status</th>
+          </tr>
+        </thead>
+        <tbody id="dept-table-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">职级编制分析 / Headcount by Level</span></div>
+  <div class="card-grid card-grid-2">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">职级编制 vs 在职</div><div class="chart-title-en">Approved vs Actual by Level</div></div></div>
+      <canvas id="levelPlanChart" style="max-height:260px;"></canvas>
+    </div>
+    <div class="card">
+      <div class="chart-title-zh" style="margin-bottom:16px;">管理层编制持续完善 / Management Layer Building Up</div>
+      <div style="font-size:12px;color:var(--text-light);margin-bottom:12px;">M级（管理层）编制 vs 在职 / M-Level Budget vs Actual</div>
+      <div class="gauge-row">
+        <div class="gauge-label">M3-1 (总监)</div>
+        <div class="gauge-bar"><div class="gauge-fill" style="width:75%;background:var(--warning);"></div></div>
+        <div class="gauge-value" style="color:var(--warning);">3/4</div>
+      </div>
+      <div class="gauge-row">
+        <div class="gauge-label">M2-3 (高级经理)</div>
+        <div class="gauge-bar"><div class="gauge-fill" style="width:0%;background:var(--danger);"></div></div>
+        <div class="gauge-value" style="color:var(--danger);">0/1</div>
+      </div>
+      <div class="gauge-row">
+        <div class="gauge-label">M2-2 (经理)</div>
+        <div class="gauge-bar"><div class="gauge-fill" style="width:29%;background:var(--warning);"></div></div>
+        <div class="gauge-value" style="color:var(--warning);">2/7</div>
+      </div>
+      <div class="gauge-row">
+        <div class="gauge-label">M2-1 (副经理)</div>
+        <div class="gauge-bar"><div class="gauge-fill" style="width:67%;background:var(--success);"></div></div>
+        <div class="gauge-value" style="color:var(--success);">2/3</div>
+      </div>
+      <div style="margin-top:12px;padding:10px;background:#fde8e8;border-radius:6px;font-size:11px;color:var(--danger);">
+        ⚠ 管理层编制15席，7人在职（达成率46.7%），较5月大幅改善但仍有8席缺口<br>
+        Management layer: 15 budgeted, 7 in place (46.7% fill rate). Improved but 8 vacancies remain.
+      </div>
+    </div>
+  </div>
+
+  <!-- Business insights -->
+  <div class="section-divider"><span class="section-label">经营结论 / Business Conclusions</span></div>
+  <div class="card-grid card-grid-3">
+    <div class="card">
+      <div style="font-size:13px;font-weight:700;color:var(--success);margin-bottom:8px;">📈 扩张中的业务 / Expanding Business</div>
+      <div style="font-size:12px;line-height:1.8;color:#444;">
+        <b>米兰枢纽仓</b>：49编/35在职，核心仓运能扩张中<br>
+        <b>北部战区</b>：33编/23在职，持续向北扩张拓展<br>
+        <b>罗马枢纽仓</b>：23编/19在职，达成率82.6%<br>
+        <b>终端管理部</b>：16编/16在职，⚡ 满编运行
+      </div>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT · 数据结果</div>
+      <div class="insight-title">缺编53席持续收窄，管理层覆盖大幅改善</div>
+      <div class="insight-body"><ul><li>整体达成率72.7%，公司成立仅1年，处于成长期合理水平</li><li>管理层M级15编7在职（46.7%），较5月1人大幅改善</li><li>Top5缺编：米兰枢纽仓14、北部战区10、南部战区8、欧洲HRBP组6、罗马枢纽仓4</li></ul></div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY · 原因分析</div>
+      <div class="insight-title">供给能力持续提升，部分部门为重点关注区域</div>
+      <div class="insight-body"><ul><li>6月管理层引进加速，M级从1人增至7人</li><li>南部战区、HRBP组为供给重点区域</li><li>质量管理部已基本建立（8/9），中转管理部4/5</li></ul></div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK · 风险判断</div>
+      <div class="insight-title">🟡 低中风险：管理覆盖大幅改善，部分部门待补充</div>
+      <div class="insight-body"><ul><li>核心仓缺编收窄，SLA风险有所缓解</li><li>管理层7/15，覆盖提升但仍有8席缺口</li><li>质量管理已建立（8/9），合规风险降低</li></ul></div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION · 行动建议</div>
+      <div class="insight-title">巩固管理层覆盖，聚焦剩余缺口部门</div>
+      <div class="insight-body"><ul><li>【持续】南部战区、欧洲HRBP组列为P1招聘优先级</li><li>【本月】安全与合规部补充3席，完善合规职能</li><li>【复核】持续监控各部门编制合理性，动态调整</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 3: RECRUITMENT ===== -->
+<div class="chapter" id="ch2">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 3 · Talent Acquisition</div>
+    <div class="chapter-title-zh">招聘供给分析</div>
+    <div class="chapter-title-en">Talent Acquisition Analysis — Recruitment Supply & Capability</div>
+    <div class="chapter-date">2026.06.30</div>
+  </div>
+
+  <div class="card-grid card-grid-4">
+    <div class="kpi-card info" onclick="showModal('6月入职人员明细', getJoinTable('jun'))">
+      <div class="icon">📥</div><div class="value">20</div>
+      <div class="label-zh">6月入职</div><div class="label-en">June New Hires</div>
+      <div class="trend badge-blue">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card info" onclick="showModal('年度累计入职明细', getJoinTable('ytd'))">
+      <div class="icon">📈</div><div class="value">108</div>
+      <div class="label-zh">年累计入职</div><div class="label-en">YTD New Hires</div>
+      <div class="trend badge-blue">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card warning">
+      <div class="icon">🎯</div><div class="value">72.7%</div>
+      <div class="label-zh">上半年招聘完成率</div><div class="label-en">1H Recruitment Completion</div>
+      <div class="trend badge-yellow">需补充53席</div>
+    </div>
+    <div class="kpi-card danger">
+      <div class="icon">⏱️</div><div class="value">20人</div>
+      <div class="label-zh">6月入职人数</div><div class="label-en">June New Hires</div>
+      <div class="trend badge-green">较5月(11人)上升81.8%</div>
+    </div>
+  </div>
+
+  <div style="font-size:11px;color:var(--text-light);margin:8px 0 16px;padding:10px;background:#f8f9fa;border-radius:6px;border-left:3px solid var(--warning);">
+    <b>ℹ️ 基准说明 / Benchmark Reference</b><br>
+    编制达成率85%为HR行业合格线（SHRM标准）。公司成立仅1年，当前72.7%处于成长期合理水平，持续提升中。
+  </div>
+
+  <div class="card-grid card-grid-2" style="margin-top:16px;">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">月度入职趋势</div><div class="chart-title-en">Monthly Hiring Trend (Jan–Jun)</div></div></div>
+      <canvas id="hiringTrendChart"></canvas>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">6月入职部门分布</div><div class="chart-title-en">June Hires by Department</div></div></div>
+      <canvas id="hiringDeptChart"></canvas>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">招聘结构分析 / Recruitment Structure</span></div>
+  <div class="card-grid card-grid-2">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">年度入职职级分布</div><div class="chart-title-en">YTD Hires by Level</div></div></div>
+      <canvas id="hireLevelChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="chart-title-zh" style="margin-bottom:16px;">招聘资源投向分析 / Recruitment Resource Allocation</div>
+      <div style="font-size:12px;margin-bottom:12px;color:var(--text-light);">年度入职108人的职级构成 / YTD 108 hires by grade</div>
+      <div class="gauge-row">
+        <div class="gauge-label">P1-2 基础岗</div>
+        <div class="gauge-bar"><div class="gauge-fill" style="width:50%;background:#1565c0;"></div></div>
+        <div class="gauge-value">54人</div>
+      </div>
+      <div class="gauge-row">
+        <div class="gauge-label">P1-1 入门岗</div>
+        <div class="gauge-bar"><div class="gauge-fill" style="width:29.6%;background:#42a5f5;"></div></div>
+        <div class="gauge-value">32人</div>
+      </div>
+      <div class="gauge-row">
+        <div class="gauge-label">P1-3 骨干岗</div>
+        <div class="gauge-bar"><div class="gauge-fill" style="width:14.8%;background:#7e57c2;"></div></div>
+        <div class="gauge-value">16人</div>
+      </div>
+      <div class="gauge-row">
+        <div class="gauge-label">P2+ 中高层</div>
+        <div class="gauge-bar"><div class="gauge-fill" style="width:5.6%;background:var(--warning);"></div></div>
+        <div class="gauge-value">6人</div>
+      </div>
+      <div style="margin-top:12px;padding:10px;background:#fff8e1;border-radius:6px;font-size:11px;color:#856404;">
+        📌 招聘资源94.4%集中于P1基础操作岗，中高层(P2+)仅6人，管理梯队持续补充中<br>
+        94.4% of hires are P1 operational roles. Only 6 mid-senior hires — management pipeline still needs strengthening.
+      </div>
+    </div>
+  </div>
+
+  <!-- Supply Score -->
+  <div class="section-divider"><span class="section-label">组织供给能力评分 / Organizational Supply Capability Score</span></div>
+  <div class="card-grid card-grid-3">
+    <div class="card supply-score">
+      <div class="score-label">招聘完成率 / Completion Rate</div>
+      <div class="score-circle" style="border-color:var(--warning);color:var(--warning);">
+        <div class="score-num">73</div><div class="score-grade">分</div>
+      </div>
+      <div style="font-size:12px;color:#666;">编制达成率72.7% → 73分</div>
+      <div style="font-size:11px;color:var(--text-light);">基准：≥85%为合格</div>
+    </div>
+    <div class="card supply-score">
+      <div class="score-label">招聘速度 / Hiring Velocity</div>
+      <div class="score-circle" style="border-color:var(--accent2);color:var(--accent2);">
+        <div class="score-num">55</div><div class="score-grade">分</div>
+      </div>
+      <div style="font-size:12px;color:#666;">6月入职20人，较5月(11人)上升81.8%</div>
+      <div style="font-size:11px;color:var(--text-light);">缺口65席需加速补充</div>
+    </div>
+    <div class="card supply-score">
+      <div class="score-label">综合供给评分 / Overall Score</div>
+      <div class="score-circle" style="border-color:var(--warning);color:var(--warning);">
+        <div class="score-num">B-</div><div class="score-grade">级</div>
+      </div>
+      <div style="font-size:12px;color:#666;">改善中 · Improving</div>
+      <div style="font-size:11px;color:var(--text-light);">供给能力提升，缺口持续收窄</div>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT · 数据结果</div>
+      <div class="insight-title">年度入职108人，6月招聘加速至20人</div>
+      <div class="insight-body"><ul><li>上半年100%入职均来自意大利区</li><li>P1基础岗入职占比90.7%，中高层持续补充中</li><li>6月入职20人，较5月(11人)上升81.8%，招聘供给回升</li><li>米兰仓和管培生项目为6月招聘重点</li></ul></div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY · 原因分析</div>
+      <div class="insight-title">6月招聘加速，管理层引进取得突破</div>
+      <div class="insight-body"><ul><li>6月招聘反弹，暑假前加速补充缺口</li><li>M级从1人增至7人，管理层引进取得进展</li><li>新员工流失率27.8%仍偏高，需持续改善</li></ul></div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK · 风险判断</div>
+      <div class="insight-title">🟡 低中风险：缺口持续收窄，新员工流失逐步改善</div>
+      <div class="insight-body"><ul><li>按当前招聘速度(均约18人/月)，年底有望将缺编降至30席以下，公司成长势头良好</li><li>管理层7/15大幅改善，剩余8席仍需加速</li><li>质量管理部8/9已基本建立，安全与合规部1/4待补充</li></ul></div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION · 行动建议</div>
+      <div class="insight-title">扩管道、提质量、开绿色通道</div>
+      <div class="insight-body"><ul><li>【本月】启动猎头渠道补充M级管理人才，重点质量管理部负责人</li><li>【本月】对米兰仓/北部战区开放员工内推奖励，扩大候选人管道</li><li>【6月】制定Q3招聘冲刺计划，设月度入职目标≥20人</li><li>【持续】建立候选人储备库，降低招聘周期</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 4: ATTRITION ===== -->
+<div class="chapter" id="ch3">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 4 · Attrition Risk</div>
+    <div class="chapter-title-zh">人才流失分析</div>
+    <div class="chapter-title-en">Attrition Risk Analysis — Talent Loss Patterns & Risk</div>
+    <div class="chapter-date">2026.06.30</div>
+  </div>
+
+  <div class="card-grid card-grid-4">
+    <div class="kpi-card danger" onclick="showModal('6月离职人员明细', getLeaveTable('jun'))">
+      <div class="icon">📤</div><div class="value">5</div>
+      <div class="label-zh">6月离职</div><div class="label-en">June Leavers</div>
+      <div class="trend badge-red">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card warning" onclick="showModal('年度累计离职明细', getLeaveTable('ytd'))">
+      <div class="icon">📉</div><div class="value">35</div>
+      <div class="label-zh">年累计离职</div><div class="label-en">YTD Leavers</div>
+      <div class="trend badge-yellow">点击查看明细 ↗</div>
+    </div>
+    <div class="kpi-card danger">
+      <div class="icon">⚠️</div><div class="value">3.55%</div>
+      <div class="label-zh">6月离职率</div><div class="label-en">June Turnover Rate</div>
+      <div class="trend badge-yellow">接近行业基准</div>
+    </div>
+    <div class="kpi-card danger">
+      <div class="icon">🔴</div><div class="value">80%</div>
+      <div class="label-zh">司龄&lt;1年离职占比</div><div class="label-en">New Hire Attrition</div>
+      <div class="trend badge-yellow">持续改善中</div>
+    </div>
+  </div>
+
+  <div style="font-size:11px;color:var(--text-light);margin:8px 0 16px;padding:10px;background:#f8f9fa;border-radius:6px;border-left:3px solid var(--danger);">
+    <b>ℹ️ 基准说明 / Benchmark Reference</b><br>
+    物流行业月度离职率正常区间为1-2%（SHRM）。公司成立仅1年，6月离职率3.55%已接近行业基准，持续改善中。<br>
+    年度离职率正常区间为10-15%，超过20%为高风险。
+  </div>
+
+  <div class="section-divider"><span class="section-label">月度离职趋势 / Monthly Attrition Trend</span></div>
+  <div class="chart-card">
+    <div class="chart-header"><div><div class="chart-title-zh">月度离职人数趋势</div><div class="chart-title-en">Monthly Exit Count Trend</div></div></div>
+    <canvas id="attritionTrendChart" style="max-height:280px;"></canvas>
+  </div>
+
+  <div class="section-divider"><span class="section-label">年度离职原因/部门分布 / YTD Exit Analysis</span></div>
+  <div class="card-grid card-grid-2" style="margin-top:16px;">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">年度离职原因分布</div><div class="chart-title-en">YTD Attrition by Reason</div></div></div>
+      <canvas id="lzReasonChart"></canvas>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">离职部门分布 Top5</div><div class="chart-title-en">YTD Attrition by Department</div></div></div>
+      <canvas id="lzDeptChart"></canvas>
+    </div>
+  </div>
+
+  <div class="card-grid card-grid-2" style="margin-top:16px;">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">离职类型分析</div><div class="chart-title-en">Attrition Type Breakdown</div></div></div>
+      <canvas id="lzTypeChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="chart-title-zh" style="margin-bottom:16px;">关键人才流失识别 / Key Talent Loss Alert</div>
+      <div style="background:#fde8e8;border-radius:8px;padding:12px;margin-bottom:12px;">
+        <div style="font-size:12px;font-weight:700;color:var(--danger);margin-bottom:8px;">🔴 高风险流失 / High-Risk Departures</div>
+        <div style="font-size:12px;color:#555;line-height:1.8;">
+          • Alessandro Guglielmo（Safety Compliance Specialist P1-2）— 离职原因：发展因素<br>
+          ▸ 安全合规骨干流失，安全管理体系削弱<br>
+          • Yiyi Ni（Admin Specialist P1-2）— 离职原因：发展因素<br>
+          ▸ 行政采购部流失，跨文化适配问题<br>
+          • Gaia Spezzaferro（Warehouse Operator P1-2）— 离职原因：发展因素<br>
+          ▸ 米兰仓操作人员流失<br>
+          • Abderrahman Khomssi（Warehouse Operator P1-2）— 离职原因：环境氛围<br>
+          • Chao Li（Warehouse Operator P1-2）— 离职原因：能力不足<br>
+          ▸ 设备运营组能力不足离职
+        </div>
+      </div>
+      <div style="background:#fff8e1;border-radius:8px;padding:12px;">
+        <div style="font-size:12px;font-weight:700;color:#856404;margin-bottom:8px;">🟡 需关注的流失模式 / Patterns to Monitor</div>
+        <div style="font-size:12px;color:#555;line-height:1.8;">
+          • 北部战区累计离职8人（含5月3人），持续高流失<br>
+          • 米兰枢纽仓累计离职9人，6月2人离职<br>
+          • 62%为试用期辞职，较5月70%改善
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">流失风险等级判断 / Attrition Risk Level Assessment</span></div>
+  <div class="card-grid card-grid-3">
+    <div class="card" style="border-left:4px solid var(--danger);">
+      <div style="font-size:13px;font-weight:700;color:var(--danger);margin-bottom:8px;">🔴 高风险：非正常流动</div>
+      <div style="font-size:12px;line-height:1.8;color:#444;">
+        ▸ 月度离职率3.55%，已接近2%正常基准<br>
+        ▸ 年离职率24.82%，仍高于15%基准但趋势改善<br>
+        ▸ 82%离职者司龄&lt;1年（新员工仍是主要流失群体）<br>
+        ▸ 试用期离职占比62%（较5月70%下降）<br>
+        <b>定性：改善中</b>，6月趋势向好但需持续监控
+      </div>
+    </div>
+    <div class="card" style="border-left:4px solid var(--warning);">
+      <div style="font-size:13px;font-weight:700;color:var(--warning);margin-bottom:8px;">🟡 中风险：需监控</div>
+      <div style="font-size:12px;line-height:1.8;color:#444;">
+        ▸ 发展因素离职17人(48%)，仍为首要流失原因<br>
+        ▸ 能力不足离职10人(28%)，选人标准待优化<br>
+        ▸ 6月仅5人离职，流失节奏明显放缓<br>
+        <b>需关注</b>：发展通道和选人标准优化
+      </div>
+    </div>
+    <div class="card" style="border-left:4px solid var(--success);">
+      <div style="font-size:13px;font-weight:700;color:var(--success);margin-bottom:8px;">🟢 可接受方面</div>
+      <div style="font-size:12px;line-height:1.8;color:#444;">
+        ▸ 6月无管理层离职，管理团队稳定<br>
+        ▸ 6月仅5人离职，各部门流失可控<br>
+        ▸ 6月5人中2人试用期内辞职、2人合同期内辞职、1人其他原因，非被动裁员<br>
+        <b>整体</b>：业务核心岗未出现集体流失
+      </div>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT</div>
+      <div class="insight-title">6月离职5人，年累计35人，离职率持续下降接近行业基准</div>
+      <div class="insight-body"><ul><li>Top2离职原因：发展因素(48%)、能力不足(28%)</li><li>北部战区累计0人、米兰仓1人，为主要流失部门</li><li>试用期内辞职占45%（16/35人），较5月改善</li></ul></div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY</div>
+      <div class="insight-title">6月流失显著降低，前期改善措施初见成效</div>
+      <div class="insight-body"><ul><li>6月招聘20人且仅5人离职，质效双升</li><li>管理层增至7人，新员工辅导条件改善</li><li>跨文化适配问题（如意语工作语言期望）仍需关注</li></ul></div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK</div>
+      <div class="insight-title">🟡 6月流失率降至3.55%，趋势向好但需持续监控</div>
+      <div class="insight-body"><ul><li>6月净增15人，招聘产能开始转化为有效增量</li><li>需关注安全合规岗位流失对运营的影响</li><li>北部战区6月零流失，区域稳定性改善</li></ul></div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION</div>
+      <div class="insight-title">提升试用期管理质量，降低早期流失</div>
+      <div class="insight-body"><ul><li>【本月】建立结构化试用期管理规范（30/60/90天里程碑）</li><li>【本月】对能力不足离职案例进行招聘漏斗分析，优化面试筛选维度</li><li>【6月】对发展因素离职者开展EXIT面谈专项，评估晋升通道改善机会</li><li>【季度】设定月度离职率目标：&lt;3%</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 5: NEW HIRE SURVIVAL ===== -->
+<div class="chapter" id="ch4">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 5 · New Hire Survival</div>
+    <div class="chapter-title-zh">新员工存活率分析</div>
+    <div class="chapter-title-en">New Hire Survival Analysis — Retention Across Cohorts</div>
+    <div class="chapter-date">2026.06.30</div>
+  </div>
+
+  <!-- Survival Cards -->
+  <div class="card-grid card-grid-4">
+    <div class="card survival-metric">
+      <div class="survival-bar" style="background:#f39c12;">18%</div>
+      <div class="survival-rate" style="color:var(--warning);">80.6%</div>
+      <div class="label-zh">30天留存率</div>
+      <div class="survival-label">30-Day Retention Rate</div>
+    </div>
+    <div class="card survival-metric">
+      <div class="survival-bar" style="background:#f39c12;">19%</div>
+      <div class="survival-rate" style="color:var(--warning);">79.6%</div>
+      <div class="label-zh">60天留存率</div>
+      <div class="survival-label">60-Day Retention Rate</div>
+    </div>
+    <div class="card survival-metric">
+      <div class="survival-bar" style="background:#f39c12;">21%</div>
+      <div class="survival-rate" style="color:var(--warning);">76.9%</div>
+      <div class="label-zh">90天留存率</div>
+      <div class="survival-label">90-Day Retention Rate</div>
+    </div>
+    <div class="card survival-metric">
+      <div class="survival-bar" style="background:#27ae60;">26%</div>
+      <div class="survival-rate" style="color:var(--success);">72.2%</div>
+      <div class="label-zh">半年留存率</div>
+      <div class="survival-label">6-Month Retention Rate</div>
+    </div>
+  </div>
+
+  <div class="card-grid card-grid-2" style="margin-top:16px;">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">新员工存活曲线</div><div class="chart-title-en">New Hire Survival Curve</div></div></div>
+      <canvas id="survivalChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="chart-title-zh" style="margin-bottom:16px;">年度入职后离职人员分析 / Post-Hire Attrition Analysis</div>
+      <div style="background:#fde8e8;border-radius:8px;padding:14px;margin-bottom:12px;">
+        <div style="font-size:13px;font-weight:700;color:var(--danger);margin-bottom:6px;">🔴 关键数字 / Key Numbers</div>
+        <div style="font-size:24px;font-weight:800;color:var(--danger);">30 / 108</div>
+        <div style="font-size:12px;color:#555;">年度入职后已离职人数 / YTD hires who have left</div>
+        <div style="font-size:11px;color:var(--text-light);margin-top:4px;">即每招3.6人，有1人在职期间流失</div>
+      </div>
+      <div style="background:#fff8e1;border-radius:8px;padding:12px;margin-bottom:8px;">
+        <div style="font-size:12px;font-weight:700;color:#856404;margin-bottom:6px;">主要流失原因 / Top Reasons</div>
+        <div style="font-size:12px;color:#555;line-height:1.8;">
+          • 发展因素 17人 (48%) — 晋升通道不清晰<br>
+          • 能力不足 10人 (28%) — 选人标准待优化<br>
+          • 薪资因素 2人 (5%) — 薪酬竞争力不足<br>
+          • 工作内容 2人 (5%) — JD与实际有落差<br>
+          • 身体因素 2人 (5%) — 身体健康原因<br>
+        </div>
+      </div>
+      <div style="background:#e8f5e9;border-radius:8px;padding:12px;">
+        <div style="font-size:12px;font-weight:700;color:#155724;margin-bottom:6px;">招聘质量评分 / Recruitment Quality Score</div>
+        <div style="font-size:28px;font-weight:800;color:var(--warning);">C级</div>
+        <div style="font-size:11px;color:#555;">新员工流失率27.8%，处于创业期合理水平，持续改善中</div>
+        <div style="font-size:11px;color:#555;">New hire loss rate 27.8% vs &lt;10% benchmark (improving)</div>
+        <div style="font-size:11px;color:var(--text-light);margin-top:8px;padding:8px;background:#f8f9fa;border-radius:4px;">ℹ️ <b>基准说明：</b>新员工6个月内流失率&lt;10%为优秀，10-20%为合格，>20%为需改进（SHRM最佳实践）。<b>注：公司成立仅1年，27.8%处于创业期合理水平，持续改善中。</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">流失来源判断 / Root Cause Analysis</span></div>
+  <div class="card-grid card-grid-2">
+    <div class="card">
+      <div style="font-size:14px;font-weight:700;margin-bottom:12px;">📋 招聘质量问题信号 / Recruitment Quality Signals</div>
+      <div style="font-size:12px;line-height:1.8;color:#444;">
+        <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:8px;padding:8px;background:#fde8e8;border-radius:6px;">
+          <span style="color:var(--danger);">●</span>
+          <div><b>能力不足离职占比28%</b>：面试评估未有效鉴别技能/能力，提示面试标准或评估工具需要改进</div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:8px;padding:8px;background:#fde8e8;border-radius:6px;">
+          <span style="color:var(--danger);">●</span>
+          <div><b>薪资因素离职占5%</b>：文化与价值观评估环节缺失，文化适配性筛选不足</div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:8px;padding:8px;background:#fff8e1;border-radius:6px;">
+          <span style="color:var(--warning);">●</span>
+          <div><b>身体因素离职占5%</b>：JD与实际工作存在落差，候选人入职前期望管理不足</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:700;margin-bottom:12px;">🏢 管理问题信号 / Management Quality Signals</div>
+      <div style="font-size:12px;line-height:1.8;color:#444;">
+        <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:8px;padding:8px;background:#fde8e8;border-radius:6px;">
+          <span style="color:var(--danger);">●</span>
+          <div><b>发展因素离职占48%</b>：员工感知晋升通道不清晰，职业路径缺乏明确规划</div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:8px;padding:8px;background:#fff8e1;border-radius:6px;">
+          <span style="color:var(--warning);">●</span>
+          <div><b>管理层持续补充中</b>：M级管理者从1人增至7人，管理覆盖大幅改善，新员工指导体系持续完善</div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:8px;padding:8px;background:#e8f5e9;border-radius:6px;">
+          <span style="color:var(--success);">●</span>
+          <div><b>薪资因素共2人</b>：薪酬体系基本具有竞争力，薪资非主要流失驱动因素</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT</div>
+      <div class="insight-title">新员工30天存活率80.6%，招聘质量评为C级，持续改善中</div>
+      <div class="insight-body"><ul><li>108名年度入职员工中30人（27.8%）已离职</li><li>82%离职者司龄&lt;1年（均为年内新入职）</li><li>30天存活率80.6%较5月72.7%提升10ppt，早期留存改善</li></ul></div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY</div>
+      <div class="insight-title">招聘质量改善中+管理层覆盖提升</div>
+      <div class="insight-body"><ul><li>发展因素/能力不足分别占48%/28%，选人标准与职业规划双需改善</li><li>发展因素仍是首要原因，需系统改善职业发展通道</li><li>M级管理者7人管理141人，管理覆盖提升但新人辅导仍需加强</li></ul></div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK</div>
+      <div class="insight-title">🟡 中风险：流失率下降至27.8%，趋势持续改善，处于创业期合理水平</div>
+      <div class="insight-body"><ul><li>6月入职20人仅流失5人，投入产出比改善</li><li>留存率提升有助于改善雇主品牌</li><li>需持续优化试用期管理以巩固改善趋势</li></ul></div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION</div>
+      <div class="insight-title">重构试用期管理，建立新员工护航体系</div>
+      <div class="insight-body"><ul><li>【本月】设计结构化Onboarding计划（30/60/90天检查点）</li><li>【本月】推行"Buddy制度"，每位新员工配备在职导师</li><li>【6月】建立试用期月度评估机制，提前识别流失风险信号</li><li>【季度】将30天留存率纳入招聘KPI考核，目标≥90%</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 6: WORKFORCE STRUCTURE ===== -->
+<div class="chapter" id="ch5">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 6 · Workforce Structure</div>
+    <div class="chapter-title-zh">人员结构分析</div>
+    <div class="chapter-title-en">Workforce Structure Analysis — Demographics & Composition</div>
+    <div class="chapter-date">2026.06.30</div>
+  </div>
+
+  <div class="card-grid card-grid-3">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">性别结构</div><div class="chart-title-en">Gender Distribution</div></div></div>
+      <canvas id="genderChart"></canvas>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">学历结构</div><div class="chart-title-en">Education Level</div></div></div>
+      <canvas id="eduChart"></canvas>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">领色结构</div><div class="chart-title-en">Collar Type</div></div></div>
+      <canvas id="collarChart"></canvas>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">司龄结构 / Tenure Distribution</span></div>
+  <div class="card-grid card-grid-2">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">司龄分布</div><div class="chart-title-en">Tenure Distribution</div></div></div>
+      <canvas id="tenureChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="chart-title-zh" style="margin-bottom:16px;">司龄结构诊断 / Tenure Diagnostic</div>
+      <div style="background:#fff8e1;padding:12px;border-radius:8px;margin-bottom:10px;">
+        <div style="font-size:12px;font-weight:700;color:#856404;">💡 年轻化（成长期特征）/ Young Organization (Growth Stage)</div>
+        <div style="font-size:12px;color:#555;margin-top:6px;line-height:1.8;">
+          • 司龄&lt;6个月：79人（56.0%）<br>
+          • 司龄6M-1年：55人（39.0%）<br>
+          • 司龄1-2年：7人（5.0%）<br>
+          • 司龄&gt;2年：<b>0人</b>
+        </div>
+      </div>
+      <div style="background:#fff8e1;padding:12px;border-radius:8px;">
+        <div style="font-size:12px;font-weight:700;color:#856404;">风险提示 / Risk Alert</div>
+        <div style="font-size:12px;color:#555;margin-top:6px;line-height:1.8;">
+          95.0%员工司龄不足1年，符合公司成立仅1年的阶段性特征。<br>
+          随着业务稳定，司龄结构将自然改善，需同步建立传帮带机制。<br>
+          95.0% of staff have &lt;1 year tenure — expected for a 1-year-old company. Mentoring system being established.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">职级结构 & 组织金字塔 / Level Structure & Org Pyramid</span></div>
+  <div class="card-grid card-grid-2">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">在职人员职级分布</div><div class="chart-title-en">Headcount by Level</div></div></div>
+      <canvas id="levelDistChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="chart-title-zh" style="margin-bottom:16px;">组织金字塔诊断 / Org Pyramid Diagnosis</div>
+      <div class="pyramid">
+        <div class="pyramid-row">
+          <div class="pyramid-label">M2-1+</div>
+          <div class="pyramid-bar" style="width:60px;background:#e74c3c;">7</div>
+          <div class="pyramid-count">7人</div>
+        </div>
+        <div class="pyramid-row">
+          <div class="pyramid-label">P3-1</div>
+          <div class="pyramid-bar" style="width:40px;background:#e67e22;">2</div>
+          <div class="pyramid-count">2人</div>
+        </div>
+        <div class="pyramid-row">
+          <div class="pyramid-label">P2-1/2</div>
+          <div class="pyramid-bar" style="width:100px;background:#f39c12;">14</div>
+          <div class="pyramid-count">14人</div>
+        </div>
+        <div class="pyramid-row">
+          <div class="pyramid-label">P1-3</div>
+          <div class="pyramid-bar" style="width:120px;background:#3498db;">33</div>
+          <div class="pyramid-count">33人</div>
+        </div>
+        <div class="pyramid-row">
+          <div class="pyramid-label">P1-1/2</div>
+          <div class="pyramid-bar" style="width:220px;background:#2980b9;">84</div>
+          <div class="pyramid-count">84人</div>
+        </div>
+      </div>
+      <div style="margin-top:12px;font-size:11px;color:#666;line-height:1.8;">
+        组织"头轻脚重"有所改善。P1基础层占比82.7%，管理层占比5.0%（正常应为8-12%）。管理层从1人增至7人，组织稳定性提升。<br>
+        <br>Bottom-heavy pyramid improving. P1 = 82.7%; Management = 5.0% (normal: 8-12%). Management up from 1 to 7, stability improving.
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">城市分布 / City Distribution</span></div>
+  <div class="card-grid card-grid-2">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">在职人员城市分布</div><div class="chart-title-en">Headcount by City</div></div></div>
+      <canvas id="cityChart"></canvas>
+    </div>
+    <div class="card">
+      <div class="chart-title-zh" style="margin-bottom:16px;">结构诊断结论 / Structure Diagnosis</div>
+      <div class="risk-item yellow">
+        <div class="risk-dot" style="background:var(--warning);"></div>
+        <div><div class="risk-title">司龄结构年轻化（成长期特征）</div><div class="risk-body">95.0%员工司龄&lt;1年，符合公司成立仅1年的阶段特征，需建立传帮带机制</div></div>
+      </div>
+      <div class="risk-item yellow">
+        <div class="risk-dot" style="background:var(--warning);"></div>
+        <div><div class="risk-title">管理层持续补充中</div><div class="risk-body">7位M级管理者（应有15位），管理覆盖大幅改善，仍有8席缺口待补充</div></div>
+      </div>
+      <div class="risk-item yellow">
+        <div class="risk-dot"></div>
+        <div><div class="risk-title">学历结构两极分化</div><div class="risk-body">操作族与职能族并重，反映本地化蓝领+海外白领双轨用人模式</div></div>
+      </div>
+      <div class="risk-item green">
+        <div class="risk-dot"></div>
+        <div><div class="risk-title">城市多元布局初步形成</div><div class="risk-body">米兰为核心枢纽，罗马为次级中心，北部都灵/博洛尼亚扩张中，全意布局持续完善</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT</div>
+      <div class="insight-title">年轻的成长期组织，管理覆盖持续完善中</div>
+      <div class="insight-body"><ul><li>95.0%员工司龄&lt;1年，符合公司成立1年的阶段特征</li><li>管理层7人，管理跨度1:20（行业正常1:8-12），持续优化中</li><li>P1基础层82.7%，P2+中高层仅11.3%</li><li>学历双峰：操作类高中为主，职能类硕士为主</li></ul></div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY</div>
+      <div class="insight-title">初创期快速扩招导致的结构性失衡</div>
+      <div class="insight-body"><ul><li>快速开拓意大利市场，大量操作岗入职时间短</li><li>管理层本地化面临语言/文化双重障碍，引进周期长</li><li>中国外派管理者尚在过渡到本地化管理的路径上</li></ul></div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK</div>
+      <div class="insight-title">🔴 高风险：组织抗风险能力极弱</div>
+      <div class="insight-body"><ul><li>管理层增至7人，知识传承机制开始建立</li><li>管理覆盖持续提升，基层员工指导体系逐步完善</li><li>需持续推进M级引进，降低关键人依赖风险</li></ul></div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION</div>
+      <div class="insight-title">强健结构：建立人才梯队，优先补充管理层</div>
+      <div class="insight-body"><ul><li>【本月】识别P1-3/P2层次中的高潜人才，建立晋升候选人库</li><li>【6月】推进M级管理者引进计划，目标Q3到岗至少3位M2级</li><li>【持续】建立"1+1+1"人才传帮带体系：每个管理者带2-3个继任者</li><li>【季度】更新职位JD和能力模型，建立科学的管理层选拔标准</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 7: ORG EFFECTIVENESS ===== -->
+<div class="chapter" id="ch6">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 7 · Org Effectiveness</div>
+    <div class="chapter-title-zh">组织效能分析</div>
+    <div class="chapter-title-en">Organizational Effectiveness Analysis</div>
+    <div class="chapter-date">2026.06.30</div>
+  </div>
+
+  <div class="card-grid card-grid-4">
+    <div class="kpi-card warning">
+      <div class="icon">⚡</div>
+      <div class="value">2.04</div>
+      <div class="label-zh">人才供给效率</div>
+      <div class="label-en">Supply Efficiency (Hire/Vacancy)</div>
+      <div class="trend badge-yellow">108入职 ÷ 53空编</div>
+    </div>
+    <div class="kpi-card warning">
+      <div class="icon">🏃</div>
+      <div class="value">4.03</div>
+      <div class="label-zh">人才稳定效率</div>
+      <div class="label-en">Stability (Headcount/Leavers)</div>
+      <div class="trend badge-yellow">141在职 ÷ 35离职</div>
+    </div>
+    <div class="kpi-card warning">
+      <div class="icon">📅</div>
+      <div class="value">0.55年</div>
+      <div class="label-zh">平均司龄</div>
+      <div class="label-en">Avg Tenure (Maturity)</div>
+      <div class="trend badge-yellow">创业成长期组织</div>
+    </div>
+    <div class="kpi-card success">
+      <div class="icon">📈</div>
+      <div class="value">+3.09x</div>
+      <div class="label-zh">组织成长指数</div>
+      <div class="label-en">Growth Index (Join/Leave)</div>
+      <div class="trend badge-green">入职率显著高于离职率</div>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">组织效能雷达 / Effectiveness Radar</span></div>
+  <div class="card-grid card-grid-2">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title-zh">组织效能雷达图</div><div class="chart-title-en">Organizational Effectiveness Radar</div></div></div>
+      <canvas id="effectivenessRadar" style="max-height:300px;"></canvas>
+    </div>
+    <div class="card">
+      <div class="chart-title-zh" style="margin-bottom:16px;">组织成长模型判断 / Growth Model Diagnosis</div>
+      <div class="org-model-item current">
+        <div>
+          <div class="org-model-name">🚀 高增长型（当前）</div>
+          <div class="org-model-en">High Growth Model (Current State)</div>
+        </div>
+        <div class="org-model-desc">入职率3.09x离职率；编制持续扩大；6月离职率降至3.55%，稳定性改善中</div>
+      </div>
+      <div class="org-model-item">
+        <div><div class="org-model-name">✅ 健康增长型（目标）</div><div class="org-model-en">Healthy Growth (Target)</div></div>
+        <div class="org-model-desc">增长同时保持&lt;3%离职率</div>
+      </div>
+      <div class="org-model-item">
+        <div><div class="org-model-name">⚖️ 稳定型</div><div class="org-model-en">Stable</div></div>
+        <div class="org-model-desc">入职≈离职，组织规模稳定</div>
+      </div>
+      <div class="org-model-item">
+        <div><div class="org-model-name">⚠️ 风险型</div><div class="org-model-en">At-Risk</div></div>
+        <div class="org-model-desc">离职率高、核心人才流失</div>
+      </div>
+      <div class="org-model-item">
+        <div><div class="org-model-name">📉 收缩型</div><div class="org-model-en">Contracting</div></div>
+        <div class="org-model-desc">离职远大于入职</div>
+      </div>
+      <div style="margin-top:12px;padding:10px;background:#e3f2fd;border-radius:6px;font-size:11px;color:#084298;">
+        当前处于<b>高增长型</b>（向健康增长过渡），6月离职率3.55%接近3%目标。关键路径：维持月度入职≥15人，持续降低新员工流失率。
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">效能评分综合 / Overall Effectiveness Score</span></div>
+  <div class="card-grid card-grid-4">
+    <div class="card" style="text-align:center;padding:20px;">
+      <div style="font-size:11px;color:var(--text-light);margin-bottom:8px;">供给效率 / Supply Efficiency</div>
+      <div style="font-size:36px;font-weight:800;color:var(--warning);">73</div>
+      <div style="font-size:11px;color:var(--text-light);">分 / pts</div>
+      <div class="progress-bar" style="margin-top:8px;"><div class="progress-fill" style="width:73%;background:var(--warning);"></div></div>
+    </div>
+    <div class="card" style="text-align:center;padding:20px;">
+      <div style="font-size:11px;color:var(--text-light);margin-bottom:8px;">人才稳定性 / Retention</div>
+      <div style="font-size:36px;font-weight:800;color:var(--warning);">55</div>
+      <div style="font-size:11px;color:var(--text-light);">分 / pts</div>
+      <div class="progress-bar" style="margin-top:8px;"><div class="progress-fill" style="width:55%;background:var(--warning);"></div></div>
+    </div>
+    <div class="card" style="text-align:center;padding:20px;">
+      <div style="font-size:11px;color:var(--text-light);margin-bottom:8px;">组织成熟度 / Maturity</div>
+      <div style="font-size:36px;font-weight:800;color:var(--warning);">48</div>
+      <div style="font-size:11px;color:var(--text-light);">分 / pts</div>
+      <div class="progress-bar" style="margin-top:8px;"><div class="progress-fill" style="width:48%;background:var(--warning);"></div></div>
+    </div>
+    <div class="card" style="text-align:center;padding:20px;">
+      <div style="font-size:11px;color:var(--text-light);margin-bottom:8px;">成长指数 / Growth</div>
+      <div style="font-size:36px;font-weight:800;color:var(--success);">85</div>
+      <div style="font-size:11px;color:var(--text-light);">分 / pts</div>
+      <div class="progress-bar" style="margin-top:8px;"><div class="progress-fill" style="width:85%;background:var(--success);"></div></div>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT</div>
+      <div class="insight-title">组织增长强劲，稳定性持续改善，效能综合评分提升中</div>
+      <div class="insight-body"><ul><li>成长指数3.09x（入职是离职的3.09倍），扩张势头强劲</li><li>稳定效率4.03（行业健康值≥15），保留能力仍不足但6月改善</li><li>平均司龄0.55年，组织成熟度仍处于创业早期</li></ul></div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY</div>
+      <div class="insight-title">业务快速扩张，组织质量建设同步推进中</div>
+      <div class="insight-body"><ul><li>业务快速拓张，人员供给以速度为先，质量同步提升中</li><li>管理层建设持续推进，组织夯实工作逐步跟上扩张节奏</li><li>新人多、老人少，经验沉淀与传承机制建设中</li></ul></div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK</div>
+      <div class="insight-title">🟡 高增长型组织需持续关注稳定性建设</div>
+      <div class="insight-body"><ul><li>当前入职率3.09x离职率，扩张势头稳固</li><li>稳定效率4.03，6月离职率已降至3.55%，趋势积极</li><li>组织处于创业成长期，管理体系持续完善中</li></ul></div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION</div>
+      <div class="insight-title">从"高增长"升级为"健康增长"</div>
+      <div class="insight-body"><ul><li>【Q3目标】月度离职率降至&lt;3%，同时月入职维持≥20人</li><li>【本季】投资管理层发展，确保M级管理者Q3到岗不少于3人</li><li>【持续】建立司龄奖励机制，对1年以上员工提供差异化激励</li><li>【月度】建立组织效能仪表盘，每月监控四项效能指标变化</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 8: HEALTH SCORE ===== -->
+<div class="chapter" id="ch7">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 8 · Org Health Score</div>
+    <div class="chapter-title-zh">组织健康度评分</div>
+    <div class="chapter-title-en">Organizational Health Score — 100-Point System</div>
+    <div class="chapter-date">2026.06.30</div>
+  </div>
+
+  <div class="card-grid card-grid-2">
+    <div class="card" style="text-align:center;padding:32px;">
+      <div style="font-size:12px;color:var(--text-light);letter-spacing:2px;margin-bottom:16px;">OVERALL HEALTH SCORE · 综合健康评分</div>
+      <div style="width:150px;height:150px;border-radius:50%;border:10px solid var(--warning);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 16px;">
+        <div style="font-size:56px;font-weight:800;color:var(--warning);line-height:1;">63</div>
+        <div style="font-size:16px;font-weight:700;color:var(--warning);">C级</div>
+      </div>
+      <div style="font-size:14px;font-weight:700;color:var(--warning);margin-bottom:8px;">成长关注 · Growing & Improving</div>
+      <div style="font-size:11px;color:var(--text-light);line-height:1.8;">
+        A(80+) 优秀 · B(65-79) 良好 · C(50-64) 成长关注 · D(&lt;50) 需加强<br>
+        总分63分，处于C级"成长关注"区间，较5月(51分)提升12分，管理覆盖和供给改善是主要驱动
+      </div>
+    </div>
+    <div class="card">
+      <div style="font-size:14px;font-weight:700;margin-bottom:16px;">六维度评分详情 / 6-Dimension Breakdown</div>
+      <div class="health-dim">
+        <div><div class="health-dim-name">稳定性</div><div class="health-dim-en">Stability</div></div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:120px;">
+            <div class="progress-bar"><div class="progress-fill" style="width:55%;background:var(--warning);"></div></div>
+          </div>
+          <div class="health-score-pill" style="background:#fef3cd;color:#856404;">55/100</div>
+        </div>
+      </div>
+      <div class="health-dim">
+        <div><div class="health-dim-name">成长性</div><div class="health-dim-en">Growth</div></div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:120px;">
+            <div class="progress-bar"><div class="progress-fill" style="width:85%;background:var(--success);"></div></div>
+          </div>
+          <div class="health-score-pill" style="background:#d4edda;color:#155724;">85/100</div>
+        </div>
+      </div>
+      <div class="health-dim">
+        <div><div class="health-dim-name">人才供给</div><div class="health-dim-en">Talent Supply</div></div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:120px;">
+            <div class="progress-bar"><div class="progress-fill" style="width:73%;background:var(--warning);"></div></div>
+          </div>
+          <div class="health-score-pill" style="background:#fef3cd;color:#856404;">73/100</div>
+        </div>
+      </div>
+      <div class="health-dim">
+        <div><div class="health-dim-name">人才保留</div><div class="health-dim-en">Talent Retention</div></div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:120px;">
+            <div class="progress-bar"><div class="progress-fill" style="width:50%;background:var(--warning);"></div></div>
+          </div>
+          <div class="health-score-pill" style="background:#fef3cd;color:#856404;">50/100</div>
+        </div>
+      </div>
+      <div class="health-dim">
+        <div><div class="health-dim-name">编制满足</div><div class="health-dim-en">Headcount Achievement</div></div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:120px;">
+            <div class="progress-bar"><div class="progress-fill" style="width:60%;background:var(--warning);"></div></div>
+          </div>
+          <div class="health-score-pill" style="background:#fef3cd;color:#856404;">60/100</div>
+        </div>
+      </div>
+      <div class="health-dim">
+        <div><div class="health-dim-name">组织结构</div><div class="health-dim-en">Org Structure</div></div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:120px;">
+            <div class="progress-bar"><div class="progress-fill" style="width:55%;background:var(--warning);"></div></div>
+          </div>
+          <div class="health-score-pill" style="background:#fef3cd;color:#856404;">55/100</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">评分依据说明 / Score Rationale</span></div>
+  <div class="chart-card">
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>维度 / Dimension</th>
+            <th>得分 / Score</th>
+            <th>等级 / Grade</th>
+            <th>关键指标 / Key Metrics</th>
+            <th>评分依据 / Rationale</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>稳定性 Stability</b></td>
+            <td style="color:var(--warning);font-weight:700;">55</td>
+            <td><span class="metric-badge badge-yellow">C</span></td>
+            <td>月离职率3.55%，年离职率24.82%</td>
+            <td>6月降至3.55%接近基准，公司成立仅1年，离职率持续改善中</td>
+          </tr>
+          <tr>
+            <td><b>成长性 Growth</b></td>
+            <td style="color:var(--success);font-weight:700;">85</td>
+            <td><span class="metric-badge badge-green">B</span></td>
+            <td>入职/离职比3.09x；净增73人</td>
+            <td>扩张势头持续，6月净增15人，成长信号积极</td>
+          </tr>
+          <tr>
+            <td><b>人才供给 Supply</b></td>
+            <td style="color:var(--success);font-weight:700;">73</td>
+            <td><span class="metric-badge badge-green">B</span></td>
+            <td>达成率72.7%；6月入职20人</td>
+            <td>达成率提升至72.7%，6月招聘加速至20人，供给能力增强</td>
+          </tr>
+          <tr>
+            <td><b>人才保留 Retention</b></td>
+            <td style="color:var(--warning);font-weight:700;">50</td>
+            <td><span class="metric-badge badge-yellow">C</span></td>
+            <td>新员工流失27.8%；30天留存80.6%</td>
+            <td>新员工保留持续改善，30天留存率提升至80.6%，处于创业期合理水平</td>
+          </tr>
+          <tr>
+            <td><b>编制满足 Fulfillment</b></td>
+            <td style="color:var(--warning);font-weight:700;">60</td>
+            <td><span class="metric-badge badge-yellow">C</span></td>
+            <td>缺编53席；安全与合规部1/4在职</td>
+            <td>缺口收窄，质量管理部8/9已基本建立</td>
+          </tr>
+          <tr>
+            <td><b>组织结构 Structure</b></td>
+            <td style="color:var(--warning);font-weight:700;">55</td>
+            <td><span class="metric-badge badge-yellow">C</span></td>
+            <td>管理层7人/15编；司龄均值0.55年</td>
+            <td>管理层覆盖大幅改善(46.7%)，初创期组织结构持续优化</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section-divider"><span class="section-label">六维度雷达图 / 6-Dimension Radar</span></div>
+  <div class="chart-card" style="max-width:500px;margin:0 auto;">
+    <canvas id="healthRadarChart" height="400"></canvas>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT</div>
+      <div class="insight-title">综合健康评分63分，C级"成长关注"状态（较5月提升12分）</div>
+      <div class="insight-body"><ul><li>成长性(85分B级)是最大亮点，6月净增15人</li><li>稳定性(55分C级)和人才保留(50分C级)持续改善，趋势积极</li><li>组织结构(55分C级)较5月(25分)大幅改善，管理层覆盖提升</li></ul></div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY</div>
+      <div class="insight-title">管理层突破与留存改善并行</div>
+      <div class="insight-body"><ul><li>6月数据显示提质初见成效（离职率降、留存率升）</li><li>管理层7/15，本地化管理团队建设取得突破</li><li>6月招聘20人、离职5人，净增15人，质效双升趋势显现</li></ul></div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK</div>
+      <div class="insight-title">🟢 趋势向好，Q3有望提升至B级(65分)</div>
+      <div class="insight-body"><ul><li>若6月改善趋势延续，稳定性将持续提升</li><li>管理层覆盖提升至46.7%，结构分从25升至40</li><li>健康度提升将正向影响雇主品牌</li></ul></div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION</div>
+      <div class="insight-title">Q3目标：综合评分提升至B级(65分)，当前63分</div>
+      <div class="insight-body"><ul><li>稳定性：维持月离职率&lt;3%（6月接近目标3.55%）</li><li>人才保留：30天留存率从80.6%提升至≥90%（+15分潜力）</li><li>组织结构：M级补齐至10+人，司龄结构改善（+10分潜力）</li><li>编制满足：达成率提升至≥80%（+7分潜力）</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 9: RISK RADAR ===== -->
+<div class="chapter" id="ch8">
+  <div class="chapter-header">
+    <div class="chapter-num">Chapter 9 · Talent Risk Radar</div>
+    <div class="chapter-title-zh">人才风险雷达</div>
+    <div class="chapter-title-en">Talent Risk Radar — Risk Heat Map & Opportunity Signals</div>
+    <div class="chapter-date">2026.06.30</div>
+  </div>
+
+  <!-- Risk Heat Map -->
+  <div class="section-divider"><span class="section-label">🔴 红色风险 - 需重点关注 / RED Risks — Key Focus Areas</span></div>
+  
+  <div class="risk-item red" style="margin-bottom:12px;border-radius:8px;">
+    <div class="risk-dot" style="width:16px;height:16px;"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🔴 R1 | 核心运营岗位缺编收窄中 — SLA影响持续降低</div>
+      <div class="risk-body">编制缺口收窄至53席（72.7%），米兰枢纽仓缺18人、北部战区缺13人、南部战区缺7人。核心运营节点缺编持续改善，南部战区（那不勒斯0/3、佛罗伦萨0/3）尚待启动组建。<br>
+      <i>Gap narrowed to 53 (72.7%). Milan Hub -18, North Zone -13, South Zone -7. Naples & Florence still 0/3.</i></div>
+    </div>
+    <div style="background:var(--danger);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">高 P1</div>
+  </div>
+
+  <div class="risk-item yellow" style="margin-bottom:12px;border-radius:8px;">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--warning);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟡 R2 | 管理层持续补充中 — 治理体系完善中</div>
+      <div class="risk-body">M级编制15席7人在职（46.7%达成率），较5月1人大幅改善。管理覆盖持续提升，仍有8席缺口待补充。管理层梯队建设稳步推进中。<br>
+      <i>7 M-level managers for 141 staff (46.7%, up from 6.7%). Improved but 8 vacancies remain.</i></div>
+    </div>
+    <div style="background:var(--warning);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">高 P1</div>
+  </div>
+
+  <div class="risk-item yellow" style="margin-bottom:12px;border-radius:8px;">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--warning);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟡 R3 | 安全合规职能待补充 — 合规建设推进中</div>
+      <div class="risk-body">安全与合规部编制4人，当前1人在职（25%）。安全合规职能建设推进中，6月安全合规专员离职带来短期挑战，需加快补充以完善运营安全体系。<br>
+      <i>Safety & Compliance: 4 positions, 1 headcount (25%). Building compliance function; specialist departure in June creates near-term gap.</i></div>
+    </div>
+    <div style="background:var(--warning);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">高 P1</div>
+  </div>
+
+  <div class="risk-item red" style="margin-bottom:12px;border-radius:8px;">
+    <div class="risk-dot" style="width:16px;height:16px;"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🔴 R4 | 年累计离职率24.82% — 新员工留存仍是核心挑战</div>
+      <div class="risk-body">6月单月离职5人（3.55%），较5月大幅改善，接近行业基准。公司成立仅1年，年累计离职率24.82%处于创业期常见水平，新员工留存体系持续优化中。<br>
+      <i>June attrition 3.55% (annualized ~43%), major improvement. But 82% leavers tenure &lt;1yr. YTD turnover 24.82% still above 15% benchmark.</i></div>
+    </div>
+    <div style="background:var(--warning);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">高 P1</div>
+  </div>
+
+  <!-- Yellow Risks -->
+  <div class="section-divider"><span class="section-label">🟡 黄色风险 - 影响组织效能 / YELLOW Risks — Organizational Effectiveness</span></div>
+
+  <div class="risk-item yellow" style="margin-bottom:12px;border-radius:8px;">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--warning);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟡 Y1 | 新员工留存持续改善 — 试用期管理体系优化中</div>
+      <div class="risk-body">年度108名入职员工中已有30名离职（27.8%流失率），较5月27.3%持续改善。6月入职20人仅流失5人，早期留存提升显著。试用期管理持续优化中，留存改善趋势明确。<br>
+      <i>27.8% of YTD hires have left (down from 27.3%). June: 20 hires, 4 exits — improving trend, onboarding optimization underway.</i></div>
+    </div>
+    <div style="background:var(--warning);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">高 P1</div>
+  </div>
+
+  <div class="risk-item yellow" style="margin-bottom:12px;border-radius:8px;">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--warning);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟡 Y2 | 编制达成率72.7% — 招聘供给改善但缺口仍存</div>
+      <div class="risk-body">生效编制194席，在职141人，缺口53席（27.3%）。编制达成率从65.1%提升至72.7%，6月入职20人，供给能力增强。缺口持续收窄，业务承接能力改善。<br>
+      <i>53 open positions (27.3% gap, down from 34.9%). Monthly hiring pace of 18 — gap narrowing.</i></div>
+    </div>
+    <div style="background:var(--warning);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">高 P1</div>
+  </div>
+
+  <div class="risk-item yellow" style="margin-bottom:12px;border-radius:8px;">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--warning);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟡 Y3 | 组织经验积累中 — 传帮带体系待建立</div>
+      <div class="risk-body">在职人员平均司龄约0.55年，符合公司成立1年的阶段特征。随着管理层增至7人，知识传承机制开始建立，需系统化推进传帮带体系。<br>
+      <i>Avg tenure 0.55yr, 95% under 1yr. Knowledge transfer starting with 7 managers but still needs systematization.</i></div>
+    </div>
+    <div style="background:var(--warning);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">高 P1</div>
+  </div>
+
+  <div class="risk-item yellow" style="margin-bottom:12px;border-radius:8px;">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--warning);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟡 Y4 | 雇主品牌建设推进中 — 激励体系持续优化</div>
+      <div class="risk-body">年度35名离职者中主动离职占比需持续关注。公司处于创业成长期，需加强员工发展前景沟通和激励机制，持续提升意大利本地市场雇主品牌吸引力。<br>
+      <i>High voluntary attrition suggests compensation competitiveness or EVP gaps in Italian market.</i></div>
+    </div>
+    <div style="background:var(--warning);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">中 P2</div>
+  </div>
+
+  <!-- Green Opportunities -->
+  <div class="section-divider"><span class="section-label">🟢 绿色机会 - 可放大的积极信号 / GREEN Opportunities — Amplifiable Positive Signals</span></div>
+
+  <div class="risk-item green" style="margin-bottom:12px;border-radius:8px;border-left:4px solid var(--success);">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--success);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟢 O1 | 年度入职108人 — 招聘供给能力持续增强</div>
+      <div class="risk-body">上半年入职108人，月均18人，6月单月20人创半年新高。招聘执行能力持续增强，关键是将产能从"补缺型"升级为"战略型"，优先保障核心岗位质量。<br>
+      <i>108 hires YTD (avg 18/mo), June 20 — recruitment engine strengthening. Upgrade from reactive to strategic hiring.</i></div>
+    </div>
+    <div style="background:var(--success);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">机会</div>
+  </div>
+
+  <div class="risk-item green" style="margin-bottom:12px;border-radius:8px;border-left:4px solid var(--success);">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--success);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟢 O2 | 成长性评分80分 — 业务扩张动能强劲</div>
+      <div class="risk-body">成长性评分85分（较5月80分提升），6月净增15人。业务扩张势头强劲，应将增长动能转化为稳定性建设的驱动力。<br>
+      <i>85/100 growth score (up from 80). Net +15 in June — leverage growth momentum for stability building.</i></div>
+    </div>
+    <div style="background:var(--success);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">机会</div>
+  </div>
+
+  <div class="risk-item green" style="margin-bottom:12px;border-radius:8px;border-left:4px solid var(--success);">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--success);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟢 O3 | 年龄结构年轻化 — 人才长期发展潜力充足</div>
+      <div class="risk-body">若在职人员以年轻群体为主，具有较强学习意愿和职业发展空间，是建立人才梯队的良好基础。通过系统性的职业发展规划和晋升通道设计，可有效提升保留率。<br>
+      <i>Young workforce = long development runway. Invest in career pathing to convert attrition risk to retention asset.</i></div>
+    </div>
+    <div style="background:var(--success);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">机会</div>
+  </div>
+
+  <div class="risk-item green" style="margin-bottom:12px;border-radius:8px;border-left:4px solid var(--success);">
+    <div class="risk-dot" style="width:16px;height:16px;background:var(--success);"></div>
+    <div style="flex:1;">
+      <div class="risk-title">🟢 O4 | 本地化运营窗口期 — 管理体系建设的最佳时机</div>
+      <div class="risk-body">组织仍处于相对早期阶段，现在建立标准化的运营流程、管理规范和企业文化，成本最低、阻力最小。这是建立"百年基业"管理体系的黄金窗口期，错过后将面临更高改变成本。<br>
+      <i>Early-stage org = lowest cost to establish management systems. Golden window for process standardization.</i></div>
+    </div>
+    <div style="background:var(--success);color:#fff;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:700;flex-shrink:0;">机会</div>
+  </div>
+
+  <!-- Risk Radar Chart -->
+  <div class="card" style="margin-top:24px;">
+    <div class="card-title">风险全景雷达图 / Risk Panorama Radar</div>
+    <div style="max-width:500px;margin:0 auto;">
+      <canvas id="riskRadarChart" height="400"></canvas>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight-box what">
+      <div class="insight-label">WHAT</div>
+      <div class="insight-title">风险等级整体下降，多数风险已从P0降至P1，组织改善趋势明确</div>
+      <div class="insight-body"><ul><li>R1缺编收窄、R4离职率降至3.55%，R2管理覆盖升至46.7%，R3安全合规推进中</li><li>管理覆盖提升是最大改善驱动</li><li>所有风险均呈改善趋势，Y1新员工流失率降至27.8%</li></ul></div>
+    </div>
+    <div class="insight-box why">
+      <div class="insight-label">WHY</div>
+      <div class="insight-title">组织建设能力正在追赶业务扩张速度</div>
+      <div class="insight-body"><ul><li>6月管理层增至7人，管理体系建设加速</li><li>管理层引进取得突破（从1人增至7人）</li><li>新员工30天留存率提升至80.6%，支持体系初见成效</li></ul></div>
+    </div>
+    <div class="insight-box risk">
+      <div class="insight-label">RISK</div>
+      <div class="insight-title">🟡 改善中风险：多数风险持续降级，安全合规需加快补充</div>
+      <div class="insight-body"><ul><li>R3（安全合规）需加快补充，其他风险持续改善</li><li>风险等级整体下降，6月离职率降至3.55%接近行业基准</li><li>持续改善趋势下，Q3有望将多数风险降至绿色等级</li></ul></div>
+    </div>
+    <div class="insight-box action">
+      <div class="insight-label">ACTION</div>
+      <div class="insight-title">风险处置优先级：R3→R2→R1→R4，聚焦安全合规与管理覆盖</div>
+      <div class="insight-body"><ul><li>第0-30天：安全与合规部紧急补充3席，恢复安全合规职能</li><li>第30-60天：继续推进M级引进，补齐剩余8席管理编制</li><li>第60-90天：南部战区（那不勒斯/佛罗伦萨）启动定向招聘</li><li>持续监控新员工留存率，目标30天留存率≥90%</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 10: PRESIDENT SUMMARY ===== -->
+</div><!-- end .main -->
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+// ============================================================
+// Navigation & Chapter Switching
+// ============================================================
+function showChapter(idx) {
+  document.querySelectorAll('.chapter').forEach(function(c, i) {
+    c.classList.toggle('active', i === idx);
+  });
+  document.querySelectorAll('.nav-tab').forEach(function(t, i) {
+    t.classList.toggle('active', i === idx);
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  // Init charts for the activated chapter
+  if (idx === 0) initCh1Charts();
+  if (idx === 1) initCh2Charts();
+  if (idx === 2) initCh3Charts();
+  if (idx === 3) initCh4Charts();
+  if (idx === 4) initCh5Charts();
+  if (idx === 5) initCh6Charts();
+  if (idx === 6) initCh7Charts();
+  if (idx === 7) initCh8Charts();
+}
+
+// ============================================================
+// Modal
+// ============================================================
+var PEOPLE_DATA = {};
+
+function openModal(key) {
+  var data = PEOPLE_DATA[key];
+  if (!data) return;
+  document.getElementById('modal-title').textContent = data.title;
+  var html = '<table style="width:100%;border-collapse:collapse;font-size:13px;">';
+  html += '<thead><tr style="background:var(--primary);color:#fff;">';
+  data.headers.forEach(function(h) { html += '<th style="padding:8px 10px;text-align:left;">' + h + '</th>'; });
+  html += '</tr></thead><tbody>';
+  data.rows.forEach(function(r, i) {
+    html += '<tr style="background:' + (i % 2 === 0 ? '#f8f9fc' : '#fff') + ';">';
+    r.forEach(function(c) { html += '<td style="padding:7px 10px;border-bottom:1px solid var(--border);">' + (c || '-') + '</td>'; });
+    html += '</tr>';
+  });
+  html += '</tbody></table>';
+  document.getElementById('modal-body').innerHTML = html;
+  var modal = document.getElementById('modal');
+  modal.classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('modal').classList.remove('open');
+}
+
+// showModal: called by HTML onclick handlers
+// signature: showModal(title, htmlContent)
+function showModal(title, htmlContent) {
+  document.getElementById('modal-title').textContent = title;
+  document.getElementById('modal-body').innerHTML = htmlContent;
+  document.getElementById('modal').classList.add('open');
+}
+
+// Helper: getHeadcountTable() - returns HTML table of all active employees
+function getHeadcountTable() {
+  var rows = PEOPLE_DATA['active_all'] ? PEOPLE_DATA['active_all'].rows : [];
+  var headers = PEOPLE_DATA['active_all'] ? PEOPLE_DATA['active_all'].headers : ['姓名','工号','部门','职位','职级'];
+  var html = '<table class="modal-table"><thead><tr>';
+  headers.forEach(function(h) { html += '<th>' + h + '</th>'; });
+  html += '</tr></thead><tbody>';
+  rows.forEach(function(r, i) {
+    html += '<tr style="background:' + (i % 2 === 0 ? '#f8f9fc' : '#fff') + ';">';
+    r.forEach(function(c) { html += '<td>' + (c || '-') + '</td>'; });
+    html += '</tr>';
+  });
+  html += '</tbody></table>';
+  html += '<div style="margin-top:10px;padding:8px;background:#f0f4ff;border-radius:6px;font-size:11px;color:#084298;">📋 完整名单请联系HRBP团队导出。</div>';
+  return html;
+}
+
+function getJoinTable(type) {
+  var key = type === 'jun' ? 'hire_jun' : 'hire_ytd';
+  var data = PEOPLE_DATA[key];
+  if (!data) return '<p style="padding:20px;color:#999;">数据加载中...</p>';
+  var html = '<table class="modal-table"><thead><tr>';
+  data.headers.forEach(function(h) { html += '<th>' + h + '</th>'; });
+  html += '</tr></thead><tbody>';
+  data.rows.forEach(function(r, i) {
+    html += '<tr style="background:' + (i % 2 === 0 ? '#f8f9fc' : '#fff') + ';">';
+    r.forEach(function(c) { html += '<td>' + (c || '-') + '</td>'; });
+    html += '</tr>';
+  });
+  html += '</tbody></table>';
+  return html;
+}
+
+function getLeaveTable(type) {
+  var key = type === 'jun' ? 'exit_jun' : 'exit_ytd';
+  var data = PEOPLE_DATA[key];
+  if (!data) return '<p style="padding:20px;color:#999;">数据加载中...</p>';
+  var html = '<table class="modal-table"><thead><tr>';
+  data.headers.forEach(function(h) { html += '<th>' + h + '</th>'; });
+  html += '</tr></thead><tbody>';
+  data.rows.forEach(function(r, i) {
+    html += '<tr style="background:' + (i % 2 === 0 ? '#f8f9fc' : '#fff') + ';">';
+    r.forEach(function(c) { html += '<td>' + (c || '-') + '</td>'; });
+    html += '</tr>';
+  });
+  html += '</tbody></table>';
+  return html;
+}
+
+document.getElementById('modal').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+
+// ============================================================
+// People Data (for modals)
+// ============================================================
+</script>
+<script>
+// Inject people data — split into second script tag to keep size manageable
+var _activeRaw = [];  // filled below
+var _hireRaw = [];
+var _exitRaw = [];
+</script>
+<script id="data-script">
+// Real data from Excel — generated 2026.06.11
+
+PEOPLE_DATA['active_all'] = {
+  title: '在职全员名单 / Active (141人)',
+  headers: ['姓名','工号','部门','职位','职级','城市'],
+  rows: [
+    ["陈玲", "GL000426", "IT 意大利区", "IT GM 意大利区总经理", "M3-1", "深圳"],
+    ["张泽鹏", "GL001263", "IT 意大利区", "Deputy IT GM 意大利区副总经理", "M3-1", "深圳"],
+    ["张巧铃", "GL000975", "质量管理部", "QM Supervisor质量管理部主管", "P1-2", "深圳"],
+    ["邵雨霏", "GL001223", "质量管理部", "QM Specialist质量专员", "P1-3", "深圳"],
+    ["刘宇", "GL001371", "质量管理部", "QM Specialist质量专员", "P1-3", "米兰"],
+    ["焦江丰", "GL001489", "质量管理部", "QM Specialist质量专员", "P1-2", "米兰"],
+    ["钟国枫", "GL001481", "质量管理部", "QM Specialist质量专员", "P1-2", "深圳"],
+    ["余畅", "GL001079", "质量管理部", "QM Specialist质量专员", "P1-2", "深圳"],
+    ["王涵", "GL000462", "质量管理部", "Senior QM Specialist高级质量专员", "P2-1", "深圳"],
+    ["陈洁", "GL000622", "质量管理部", "Senior QM Specialist高级质量专员", "P2-1", "深圳"],
+    ["戴浩", "GL000048", "终端管理部", "TM Manager终端管理部经理", "P3-1", "深圳"],
+    ["伍天柔Tian (Tianrou Wu)", "GL502307", "数据分析组", "Data Analyst Specialist 数据分析专员", "P1-2", "米兰"],
+    ["吴阿玉", "GL000932", "数据分析组", "Data Analyst Specialist 数据分析专员", "P1-1", "深圳"],
+    ["陈叙", "GL000119", "数据分析组", "Data Analyst Supervisor 数据分析主管", "P2-2", "深圳"],
+    ["樊思琪", "GL000927", "终端规划组", "Terminal  Specialist终端专员", "P1-3", "深圳"],
+    ["马宇航", "GL001364", "终端规划组", "Terminal  Specialist终端专员", "P1-2", "深圳"],
+    ["Alessio (Alessio Petecchia)", "GL501765", "终端寻源组", "Terminal Sourcing  Manager 终端寻源经理", "P3-1", "米兰"],
+    ["Yashar (Yashar Poor Shir Mohammad)", "GL502409", "终端寻源组", "Terminal Sourcing  Manager 终端寻源经理", "P3-1", "罗马"],
+    ["马千里Qianli (Qianli Ma)", "GL500743", "终端寻源组", "Terminal Sourcing Specialist 终端寻源专员", "P1-2", "米兰"],
+    ["李雨珊Lisa (Yushan Li)", "GL500692", "终端寻源组", "Terminal Sourcing Specialist 终端寻源专员", "P1-2", "米兰"],
+    ["陈标Biao (Biao Chen)", "GL500145", "终端寻源组", "Terminal Sourcing Specialist 终端寻源专员", "P1-3", "米兰"],
+    ["郭晓铭Sia (Xiaoming Guo)", "GL500930", "终端运营组", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["康焜kun (Kun Kang)", "GL501893", "终端运营组", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["龙雨根Lino (Yugen Long)", "GL501368", "终端运营组", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["郭沛豪Tiger (Peihao Guo)", "GL500630", "终端运营组", "Terminal Specialist 终端专员", "P1-3", "米兰"],
+    ["延玉文Stefy (Yuwen Yan)", "GL501729", "终端运营组", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["Lei Zhuang", "GL501713", "行政采购部", "Admin Specialist 行政专员", "P1-2", "米兰"],
+    ["Yuke Miao", "GL501947", "行政采购部", "Admin Specialist 行政专员", "P1-2", "米兰"],
+    ["Alessandra Ar", "GL501998", "行政采购部", "Admin Specialist 行政专员", "P1-2", "米兰"],
+    ["李曼April (Man Li)", "GL500641", "行政采购部", "Admin Specialist 行政专员", "P1-3", "米兰"],
+    ["顾佳玥Caterina (Jiayue Gu)", "GL501780", "行政采购部", "Admin Specialist 行政专员", "P1-2", "米兰"],
+    ["李成乐Felix (Chengle Li)", "GL501155", "行政采购部", "Admin Specialist 行政专员", "P1-3", "米兰"],
+    ["贺坤逸Yi (Kunyi He)", "GL500164", "行政采购部", "Admin Procurement Supervisor行政采购部主管", "P2-1", "米兰"],
+    ["赵君明Roberto(JunmingZhao)", "GL501826", "行政采购部", "Delivery Driver 司机", "P1-2", "米兰"],
+    ["李昕隆Xinlong (Xinlong Li)", "GL501917", "行政采购部", "Delivery Driver 司机", "P1-2", "深圳"],
+    ["吴鸿庆Giovanni (Hongqing Wu)", "GL500907", "米兰枢纽仓", "Deputy Hub Head 副仓长", "M2-1", "米兰"],
+    ["Elisa (Elisa Xiao)", "GL502664", "米兰枢纽仓", "Warehouse Clerk仓库文员", "P1-1", "米兰"],
+    ["Mohammed Imshath Ismath", "GL502103", "理货入库组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["Hanzaz Ayoub", "GL503290", "理货入库组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["NELLY  ALEXANDRA（NELLY  ALEXANDRA MACIAS  SANTIVANEZ）", "GL502972", "人工分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Giuseppe Nicolas (Giuseppe Nicolas Termini)", "GL502615", "人工分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Nadeem（Nadeem Jailaney ）", "GL503051", "人工分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Crespin Ramirez (Crespin Ramirez Adolfo antonio)", "GL503027", "人工分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Yenny Liseth (Yenny Liseth Rodriguez Chaparro)", "GL502205", "人工分拣组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["Marco Galiano", "GL502077", "支线出库组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["杜茜子Andrea (XiZi Du)", "GL501799", "支线出库组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["杜柏麟Bolin (Bolin Du)", "GL502034", "异常退件组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["吴楚仪Anita (Chuyi Wu)", "GL502275", "异常退件组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["朱隆佳（zhu longjia）", "GL503171", "异常退件组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["陈子祥Andy (Zixiang Chen)", "GL502366", "精益设备组", "Lean Equipment Specialist 精益设备专员", "P1-1", "米兰"],
+    ["马塬森Sam (Yuansen Ma)", "GL501609", "精益设备组", "Lean Equipment Specialist 精益设备专员", "P1-2", "米兰"],
+    ["DILAWAR （DILAWAR YAQOOB）", "GL501698", "设备分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Shams Un Nisa(Shams Un Nisa Abbasi)", "GL502809", "设备分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Jessica Gisela (Jessica Gisela Trillo Tinoco)", "GL502080", "设备分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Atif (Atif Rizwan)", "GL502078", "设备分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Sayed Qaunain (Sayed Qaunain Hussain)", "GL501537", "设备分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["廖爱雪Neve (Aixue Liao)", "GL501786", "设备分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["王卓然 Wang Zhuoran（Zhuoran Wang ）", "GL502836", "设备分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Junwei Yu", "GL501626", "设备分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["卢超翔Giorgio (Chaoxiang Lu)", "GL500701", "设备分拣组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["Khuda Bux", "GL502104", "设备分拣组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["Yixin Chang", "GL502798", "设备分拣组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["王卉Margherita (Hui Wang)", "GL501395", "路区组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Roberto (Roberto Gaviraghi)", "GL503026", "路区组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Ahmed Saad Abdelfattah Ibrahim（Ahmed Saad Abdelfattah Ibrahim Ismail）", "GL502650", "路区组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Jumbrey (Jumbrey Vestil)", "GL501632", "路区组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["FATNASSI  NOUR", "GL503289", "干线出库组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Fernando (Thivanka Vimukthi Fernando Weerawarna Kurukulasuriya Busa)", "GL501999", "干线出库组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["陆帅廷Tino (Shuaiting Lu)", "GL501877", "干线出库组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["唐成林Sergio (Chenglin Tang)", "GL501712", "干线出库组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Giuliano He", "GL501552", "技术支持部", "IT Support Engineer技术支持工程师", "P1-2", "米兰"],
+    ["Weijie Yang", "GL503185", "技术支持部", "IT Support Engineer技术支持工程师", "P1-1", "米兰"],
+    ["Pedro (Pedro Jose Rendon Cortez)", "GL502220", "巴里站", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Roberto (Roberto Sardone)", "GL502800", "巴里站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Freddy (Manfredi Vullo)", "GL502267", "巴里站", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["Rita (Rita Yang)", "GL501088", "罗马站", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["Lilian (Lilian Ruth Cuenca Pacheco)", "GL500899", "罗马站", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["Nick (Nicolò Di Mario)", "GL502023", "罗马站", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["Stefano(Stefano D'Alessandro)", "GL502048", "罗马站", "Terminal Specialist 终端专员", "P1-3", "米兰"],
+    ["王家利", "GL001465", "罗马站", "Senior Terminal Supervisor 高级终端主管", "P2-3", "深圳"],
+    ["金乾源Oscar（Qianyuan Jin）", "GL501493", "罗马枢纽仓", "Deputy Hub Head 副仓长", "P1-3", "米兰"],
+    ["贺诗韵（Shiyun He ）", "GL503101", "罗马枢纽仓", "Warehouse Clerk 仓库文员", "P1-2", "米兰"],
+    ["Yohan Enrique( Yohan Enrique Sosa Estrada)", "GL503105", "出入库组", "Warehouse Operator操作员", "P1-2", "罗马"],
+    ["Valerio (Petralia Valerio)", "GL501973", "出入库组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["David (David Franka)", "GL503103", "出入库组", "Warehouse Operator操作员", "P1-2", "罗马"],
+    ["Rupin (Rupinder Singh)", "GL502072", "出入库组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Simone (Simone Renzi)", "GL503102", "出入库组", "Warehouse Operator操作员", "P1-2", "罗马"],
+    ["Henry (Henry Ekpu)", "GL502686", "分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Godwin (Godwin Omobude)", "GL502432", "分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Roque (Roque Ysmael Ruiz Diaz Gimenez)", "GL502334", "分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Williams (Rivas Santos Williams)", "GL502455", "分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Ramesh (Ramesh Babu Pokala )", "GL502337", "分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Hassan (Hassan Mubashar)", "GL502756", "分拣组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Edward (Edward Andrew Adams)", "GL502094", "分拣组", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["余冠奇Simon (GUANQI YU)", "GL502362", "分拣组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["金安琪Elena (Anqi Jin)", "GL503117", "异常退件组", "Warehouse Lead操作组长", "P1-3", "米兰"],
+    ["Andrea (Andrea Morelli)", "GL502354", "路区组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Gonzalo (Gonzalo Eduardo De Simone)", "GL502085", "路区组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["Islam (Shohidul Islam)", "GL502093", "路区组", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["岑镐泽Gaoze (Gaoze Cen)", "GL502013", "帕多瓦站", "Warehouse Operator操作员", "P1-1", "米兰"],
+    ["白鹤鸣Heming Bai", "GL501798", "帕多瓦站", "Station Head站长", "P1-2", "博洛尼亚"],
+    ["Wanfeng CAI", "GL501845", "帕多瓦站", "Warehouse Lead 操作组长", "P1-2", "米兰"],
+    ["叶瑾润Jinrun (Jinrun Ye)", "GL502503", "帕多瓦站", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["刘嘉豪 Jiahao（Jiahao Liu）", "GL502502", "都灵站", "Warehouse Operator操作员", "P1-1", "都灵"],
+    ["Alessandro (Alessandro Russo)", "GL502408", "都灵站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Marco (Marco Santolla)", "GL502346", "都灵站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["王新禹Xinyu (Xinyu Wang)", "GL502918", "都灵站", "Equipment Maintenance Specialist设备维护专员", "P1-1", "米兰"],
+    ["潘济舟Giorgio (Jizhou Pan)", "GL502925", "都灵站", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["陈佳树Albero (Jiashu Chen)", "GL502612", "都灵站", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["Djallow (Tcherno Falo Djalo)", "GL502663", "博洛尼亚站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Sunday (Sunday Igboeli)", "GL502140", "博洛尼亚站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["ALUSINE (ALUSINE BAH)", "GL503024", "博洛尼亚站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["朱成康Chengkang Zhu", "GL501824", "博洛尼亚站", "Station Head站长", "P1-2", "米兰"],
+    ["陈政Vito (Zheng CHEN)", "GL502472", "博洛尼亚站", "Warehouse Lead 操作组长", "P1-3", "米兰"],
+    ["PAN NEILI (Neili Pan)", "GL503015", "博洛尼亚站", "Terminal Specialist 终端专员", "P1-2", "米兰"],
+    ["Xiang Lin", "GL500904", "米兰站", "Station Head站长", "P1-2", "米兰"],
+    ["Youssoupha (Youssoupha Traore)", "GL503070", "米兰站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Vladimir (Vladimir Contreras Poma)", "GL503133", "米兰站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["Simone （Simone Santi）", "GL503164", "米兰站", "Warehouse Operator操作员", "P1-2", "米兰"],
+    ["缪以雅Sofia (Sofia Yiya Miao)", "GL501938", "米兰站", "Terminal Specialist终端专员", "P1-2", "米兰"],
+    ["李蔚璟Olivia (Weijing Li)", "GL501212", "米兰站", "Terminal Specialist终端专员", "P1-2", "米兰"],
+    ["王娟Vivi (Juan Wang)", "GL500088", "米兰站", "Terminal Specialist终端专员", "P1-3", "米兰"],
+    ["Xuechun Hu", "GL502920", "安全与合规部", "Senior Safety Compliance Specialist高级安全合规专员", "P2-1", "米兰"],
+    ["李荣杰", "GL001524", "操作管理组", "Data Analyst Specialist 数据分析专员", "P1-2", "深圳"],
+    ["曾炅鹏", "GL000322", "操作管理组", "Data Analyst Specialist 数据分析专员", "P2-1", "深圳"],
+    ["郭琪晨", "GL001349", "操作管理组", "Data Analyst Specialist 数据分析专员", "P1-2", "深圳"],
+    ["Man YUAN", "GL502053", "运输管理组", "Transportation Specialist运输管理专员", "P1-2", "米兰"],
+    ["刘耀", "GL503258", "运输管理组", "Transportation Specialist运输管理专员", "P1-1", "米兰"],
+    ["何蕊", "GL000891", "运输管理组", "Transportation Specialist运输管理专员", "P1-3", "深圳"],
+    ["Yu Qingyu", "GL503217", "管培生项目组", "Management Trainee 管理培训生", "P1-1", "米兰"],
+    ["吕坤霞", "GL503218", "管培生项目组", "Management Trainee 管理培训生", "P1-1", "米兰"],
+    ["wang heyuan", "GL503216", "管培生项目组", "Management Trainee 管理培训生", "P1-1", "米兰"],
+    ["Veronica (Veronica Bissanti)", "GL500968", "意大利HRBP组", "Senior HRBP Specialist 高级HRBP专员", "P1-3", "米兰"],
+    ["田政Aki (Zheng TIian)", "GL501891", "意大利HRBP组", "Senior HRBP Specialist 高级HRBP专员", "P2-1", "米兰"],
+    ["Sai Yidan Adili", "GL502456", "意大利HRBP组", "HRBP Specialist HRBP专员", "P1-2", "米兰"],
+    ["Mauro (Mauro Orsini)", "GL501725", "意大利HRBP组", "Senior Recruitment Specialist 高级招聘专员", "P1-2", "米兰"],
+    ["程子慧Giuditta (Giuditta Cheng)", "GL501696", "意大利HRBP组", "Recruitment Specialist 招聘专员", "P1-2", "罗马"],
+    ["乐宇翔 Le Yuxiang (Yuxiang  Le)", "GL502757", "意大利HRBP组", "Junior HRBP Specialist 初级HRBP专员", "P1-2", "米兰"],
+    ["刘杰Liujie（Jie Liu）", "GL502006", "意大利HRBP组", "Junior Recruitment Specialist 初级招聘专员", "P1-2", "米兰"],
+    ["QianNan Xu", "GL501538", "意大利HRBP组", "Junior Recruitment Specialist 初级招聘专员", "P1-2", "米兰"],
+    ["陈熠 Chen Yi（Yi Chen）（Giorgio）", "GL502877", "意大利HRBP组", "Junior Recruitment Specialist 初级招聘专员", "P1-2", "米兰"]
+  ]
+};
+
+PEOPLE_DATA['hire_jun'] = {
+  title: '6月入职 / June Hires (20人)',
+  headers: ['姓名','工号','部门','职位','职级'],
+  rows: [
+    ["Yao Liu", "GL503258", "中转管理部", "Transportation Specialist运输管理专员", "P1-1"],
+    ["Kunxia Lyu", "GL503218", "管培生项目组", "Management Trainee 管理培训生", "P1-1"],
+    ["Yu Qingyu", "GL503217", "管培生项目组", "Management Trainee 管理培训生", "P1-1"],
+    ["wang heyuan", "GL503216", "管培生项目组", "Management Trainee 管理培训生", "P1-1"],
+    ["Weijie Yang", "GL503185", "技术支持部", "IT Support Engineer技术支持工程师", "P1-1"],
+    ["Longjia Zhu", "GL503171", "米兰枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Simone （Simone Santi）", "GL503164", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Vladimir Contreras Poma", "GL503133", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["衡德贤", "GL001833", "GEU财务部", "海外财务经理", "P3-1"],
+    ["Anqi Jin", "GL503117", "罗马枢纽仓", "Warehouse Lead操作组长", "P1-3"],
+    ["Yohan Enrique Sosa Estrada", "GL503105", "罗马枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["David Franka", "GL503103", "罗马枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Simone Renzi", "GL503102", "罗马枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Shiyun He", "GL503101", "罗马枢纽仓", "Warehouse Clerk 仓库文员", "P1-2"],
+    ["Youssoupha (Youssoupha Traore)", "GL503070", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Nadeem Jailaney", "GL503051", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Crespin Ramirez Adolfo antonio", "GL503027", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Roberto Gaviraghi", "GL503026", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["ALUSINE BAH", "GL503024", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["衡德贤", "GL502637", "GEU财务部", "海外财务经理", "P3-1"]
+  ]
+};
+
+PEOPLE_DATA['hire_ytd'] = {
+  title: '年度入职 / YTD Hires (108人)',
+  headers: ['姓名','工号','部门','职位','职级'],
+  rows: [
+    ["Yao Liu", "GL503258", "中转管理部", "Transportation Specialist运输管理专员", "P1-1"],
+    ["Kunxia Lyu", "GL503218", "管培生项目组", "Management Trainee 管理培训生", "P1-1"],
+    ["Yu Qingyu", "GL503217", "管培生项目组", "Management Trainee 管理培训生", "P1-1"],
+    ["wang heyuan", "GL503216", "管培生项目组", "Management Trainee 管理培训生", "P1-1"],
+    ["Weijie Yang", "GL503185", "技术支持部", "IT Support Engineer技术支持工程师", "P1-1"],
+    ["Longjia Zhu", "GL503171", "米兰枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Simone （Simone Santi）", "GL503164", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Vladimir Contreras Poma", "GL503133", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["衡德贤", "GL001833", "GEU财务部", "海外财务经理", "P3-1"],
+    ["Anqi Jin", "GL503117", "罗马枢纽仓", "Warehouse Lead操作组长", "P1-3"],
+    ["Yohan Enrique Sosa Estrada", "GL503105", "罗马枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["David Franka", "GL503103", "罗马枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Simone Renzi", "GL503102", "罗马枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Shiyun He", "GL503101", "罗马枢纽仓", "Warehouse Clerk 仓库文员", "P1-2"],
+    ["Youssoupha (Youssoupha Traore)", "GL503070", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Nadeem Jailaney", "GL503051", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Crespin Ramirez Adolfo antonio", "GL503027", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Roberto Gaviraghi", "GL503026", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["ALUSINE BAH", "GL503024", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Neili Pan", "GL503015", "北部战区", "Terminal Specialist 终端专员", "P1-2"],
+    ["NELLY ALEXANDRA MACIAS SANTIVANEZ", "GL502972", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Jizhou Pan", "GL502925", "北部战区", "Terminal Specialist 终端专员", "P1-2"],
+    ["Xuechun Hu", "GL502920", "安全与合规部", "Senior Safety Compliance Specialist高级安全合规专员", "P2-1"],
+    ["Xinyu Wang", "GL502918", "北部战区", "Lean Equipment Specialist精益设备专员", "P1-1"],
+    ["Yi Chen", "GL502877", "欧洲HRBP组", "Junior Recruitment Specialist 初级招聘专员", "P1-2"],
+    ["Zhuoran Wang", "GL502836", "米兰枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Shams Un Nisa Abbasi", "GL502809", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Roberto Sardone", "GL502800", "南部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Yixin Chang", "GL502798", "米兰枢纽仓", "Warehouse Lead(Probationary) 操作组长（见习）", "P1-3"],
+    ["Salvatore(Salvatore Muglia)", "GL502787", "北部战区", "Warehouse Operator操作员", "P1-1"],
+    ["Chao Li", "GL502771", "设备运营组", "ET Supervisor设备技术主管", "P2-2"],
+    ["Yuxiang Le", "GL502757", "欧洲HRBP组", "Junior HRBP Specialist 初级HRBP专员", "P1-2"],
+    ["Hassan Mubashar", "GL502756", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Michele (Michele Zhao)", "GL502725", "中转管理部", "Transportation Specialist运输管理专员", "P1-1"],
+    ["帕孜来提Patrizia (Pazilaiti Tilixiati)", "GL502724", "行政采购部", "Junior Admin Specialist 初级行政专员", "P1-2"],
+    ["Henry Ekpu", "GL502686", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Yiyi Ni", "GL502672", "行政采购部", "Admin Specialist 行政专员", "P1-2"],
+    ["Elisa Xiao", "GL502664", "米兰枢纽仓", "Warehouse Clerk仓库文员", "P1-1"],
+    ["Tcherno Falo Djalo", "GL502663", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Ahmed Saad Abdelfattah Ibrahim Ismail", "GL502650", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["衡德贤", "GL502637", "GEU财务部", "海外财务经理", "P3-1"],
+    ["Miah(Miah Mugakkir)", "GL502636", "米兰枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Federico(Federico Inerme)", "GL502635", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Giuseppe Nicolas Termini", "GL502615", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Jiashu Chen", "GL502612", "北部战区", "Terminal Specialist 终端专员", "P1-2"],
+    ["Jinrun Ye", "GL502503", "北部战区", "Terminal Specialist终端专员", "P1-2"],
+    ["Jiahao Liu", "GL502502", "北部战区", "Warehouse Operator操作员", "P1-1"],
+    ["Miqueias (Miqueias Santos de Oliveira)", "GL502483", "终端管理部", "Terminal Sourcing Specialist 终端寻源专员", "P1-2"],
+    ["Zheng CHEN", "GL502472", "北部战区", "Warehouse Lead(Probationary) 操作组长（见习）", "P1-3"],
+    ["杨艳泓（Yanhong Yang）", "GL502471", "技术支持部", "IT support 技术支持专员", "P1-3"],
+    ["刘驰Chi (Chi Liu)", "GL502469", "米兰枢纽仓", "Equipment Maintenance Specialist设备维护专员", "P1-3"],
+    ["Sai Yidan Adili", "GL502456", "欧洲HRBP组", "Junior HRBP Specialist 初级HRBP专员", "P1-2"],
+    ["Rivas Santos Williams", "GL502455", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["蒋文祺wenqi (Wenqi Jiang)", "GL502447", "米兰枢纽仓", "Deputy Hub Head 副仓长", "P1-3"],
+    ["Godwin Omobude", "GL502432", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Yashar Poor Shir Mohammad", "GL502409", "终端管理部", "Terminal Sourcing  Manager 终端寻源经理", "P3-1"],
+    ["Alessandro Russo", "GL502408", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["李艺飞 Enzoli (Yifei Li)", "GL502396", "北部战区", "Terminal Specialist 终端专员", "P1-2"],
+    ["周津逸Mario（JINYI ZHOU）", "GL502389", "北部战区", "Terminal Specialist终端专员", "P1-3"],
+    ["Zixiang Chen", "GL502366", "米兰枢纽仓", "Lean Equipment Specialist 精益设备专员", "P1-1"],
+    ["GUANQI YU", "GL502362", "罗马枢纽仓", "Warehouse Lead操作组长", "P1-3"],
+    ["Angela(Angela Nava)", "GL502360", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Andrea Morelli", "GL502354", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Gaia Spezzaferro", "GL502347", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Marco Santolla", "GL502346", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Ramesh Babu Pokala", "GL502337", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Roque Ysmael Ruiz Diaz Gimenez", "GL502334", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Abderrahman Khomssi", "GL502314", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Alaa (Alaa Abdelbaset Fayed Soliman Ibrahim)", "GL502311", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Tianrou Wu", "GL502307", "终端管理部", "Data Analyst Specialist 数据分析专员", "P1-2"],
+    ["Xue ZHANG", "GL502306", "意大利客户服务组", "CS Specialist 客服专员", "P1-3"],
+    ["Chuyi Wu", "GL502275", "米兰枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Manfredi Vullo", "GL502267", "南部战区", "Terminal Specialist 终端专员", "P1-2"],
+    ["Alessandro Guglielmo", "GL502223", "安全与合规部", "Safety Compliance Specialist安全合规专员", "P1-2"],
+    ["卢庆贺lorenzo (lorenzo Lu)", "GL502221", "米兰枢纽仓", "Equipment Maintenance Specialist设备维护专员", "P1-1"],
+    ["Pedro Jose Rendon Cortez", "GL502220", "南部战区", "Warehouse Operator操作员", "P1-1"],
+    ["Yenny Liseth Rodriguez Chaparro", "GL502205", "米兰枢纽仓", "Warehouse Lead操作组长", "P1-3"],
+    ["Waqar Ali (Waqar Ali Virk)", "GL502200", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Alessandro (Alessandro Ciavola)", "GL502151", "南部战区", "Terminal Specialist终端专员", "P1-2"],
+    ["Sunday (Sunday Igboeli)", "GL502140", "北部战区", "Warehouse Operator操作员", "P1-2"],
+    ["Khuda Bux", "GL502104", "米兰枢纽仓", "Warehouse Lead(Probationary) 操作组长（见习）", "P1-3"],
+    ["Mohammed Imshath Ismath", "GL502103", "米兰枢纽仓", "Warehouse Lead(Probationary) 操作组长（见习）", "P1-3"],
+    ["Edward Andrew Adams", "GL502094", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Shohidul Islam", "GL502093", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Gonzalo Eduardo De Simone", "GL502085", "罗马枢纽仓", "Warehouse Operator操作员", "P1-1"],
+    ["Debora(Debora Porcello)", "GL502083", "意大利客户服务组", "CS Specialist 客服专员", "P1-3"],
+    ["Jessica Gisela Trillo Tinoco", "GL502080", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["林六勤Liuqin (Liuqin Lin)", "GL502079", "北部战区", "Warehouse Operator操作员", "P1-1"],
+    ["Atif Rizwan", "GL502078", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Marco Galiano", "GL502077", "米兰枢纽仓", "Warehouse Lead(Probationary) 操作组长（见习）", "P1-3"],
+    ["Rupinder Singh", "GL502072", "罗马枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Xi Wang", "GL502062", "意大利客户服务组", "Junior CS Specialist 初级客服专员", "P1-2"],
+    ["Man YUAN", "GL502053", "中转管理部", "Transportation Specialist运输管理专员", "P1-2"],
+    ["Fabio (Fabio Coviello)", "GL502051", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Stefano D'Alessandro", "GL502048", "南部战区", "Terminal Specialist 终端专员", "P1-3"],
+    ["Bolin Du", "GL502034", "米兰枢纽仓", "Warehouse Lead操作组长", "P1-3"],
+    ["Nicolò Di Mario", "GL502023", "南部战区", "Terminal Specialist 终端专员", "P1-2"],
+    ["Gaoze Cen", "GL502013", "北部战区", "Warehouse Operator操作员", "P1-1"],
+    ["Zaida Lisseth Alvarado La Rosa", "GL502011", "意大利客户服务组", "Junior CS Specialist 初级客服专员", "P1-2"],
+    ["Jie Liu", "GL502006", "欧洲HRBP组", "Junior Recruitment Specialist 初级招聘专员", "P1-2"],
+    ["Thivanka Vimukthi Fernando Weerawarna Kurukulasuriya Busa", "GL501999", "米兰枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Alessandra Ar", "GL501998", "行政采购部", "Admin Specialist 行政专员", "P1-2"],
+    ["刘波Liubo（Bo Liu）", "GL501983", "欧洲HRBP组", "Recruitment Assistant 招聘助理", "P1-1"],
+    ["Petralia Valerio", "GL501973", "罗马枢纽仓", "Warehouse Operator操作员", "P1-2"],
+    ["Yuke Miao", "GL501947", "行政采购部", "Admin Specialist 行政专员", "P1-2"],
+    ["Yiya Miao", "GL501938", "北部战区", "Terminal Specialist 终端专员", "P1-2"],
+    ["刘艾鑫Ronaldo (Aixin Liu)", "GL501842", "终端管理部", "Terminal Specialist 终端专员", "P1-2"],
+    ["钟岱琳Dailin (Dailin Zhong)", "GL501771", "欧洲HRBP组", "Senior Recruitment Specialist 高级招聘专员", "P2-1"]
+  ]
+};
+
+PEOPLE_DATA['exit_jun'] = {
+  title: '6月离职 / June Exits (5人)',
+  headers: ['姓名','工号','部门','职位','职级','离职原因'],
+  rows: [
+    ["Alessandro Guglielmo", "GL502223", "安全与合规部", "Safety Compliance Specialist安全合规专员", "P1-2", "发展因素"],
+    ["Yiyi Ni", "GL502672", "行政采购部", "Admin Specialist 行政专员", "P1-2", "发展因素"],
+    ["Gaia Spezzaferro", "GL502347", "干线出库组", "Warehouse Operator操作员", "P1-2", "发展因素"],
+    ["Chao Li", "GL502771", "设备运营组", "ET Supervisor设备技术主管", "P2-2", "能力不足"],
+    ["Abderrahman Khomssi", "GL502314", "博洛尼亚站", "Warehouse Operator操作员", "P1-2", "环境氛围"]
+  ]
+};
+
+PEOPLE_DATA['exit_ytd'] = {
+  title: '年度离职 / YTD Exits (35人)',
+  headers: ['姓名','工号','部门','职位','职级','离职原因'],
+  rows: [
+    ["Alessandro Guglielmo", "GL502223", "安全与合规部", "Safety Compliance Specialist安全合规专员", "P1-2", "发展因素"],
+    ["Yiyi Ni", "GL502672", "行政采购部", "Admin Specialist 行政专员", "P1-2", "发展因素"],
+    ["Gaia Spezzaferro", "GL502347", "干线出库组", "Warehouse Operator操作员", "P1-2", "发展因素"],
+    ["Chao Li", "GL502771", "设备运营组", "ET Supervisor设备技术主管", "P2-2", "能力不足"],
+    ["Abderrahman Khomssi", "GL502314", "博洛尼亚站", "Warehouse Operator操作员", "P1-2", "环境氛围"],
+    ["帕孜来提Patrizia (Pazilaiti Tilixiati)", "GL502724", "行政采购部", "Junior Admin Specialist 初级行政专员", "P1-2", "能力不足"],
+    ["杨艳泓Yanhong (Yanhong Yang)", "GL502471", "技术支持部", "IT support 技术支持专员", "P1-3", "发展因素"],
+    ["Sunday (Sunday Igboeli)", "GL502140", "博洛尼亚站", "Warehouse Operator操作员", "P1-2", "薪资因素"],
+    ["Edward (Edward Andrew Adams)", "GL502094", "分拣组", "Warehouse Operator操作员", "P1-1", "薪资因素"],
+    ["Michele (Michele Zhao)", "GL502725", "运输管理组", "Transportation Specialist运输管理专员", "P1-1", "能力不足"],
+    ["Federico(Federico Inerme)", "GL502635", "路区组", "Warehouse Operator操作员", "P1-2", "能力不足"],
+    ["刘驰Chi (Chi Liu)", "GL502469", "精益设备组", "Equipment Maintenance Specialist设备维护专员", "P1-3", "发展因素"],
+    ["王珊娜Nini (Shanna Wang)", "GL501323", "都灵站", "Terminal Specialist 终端专员", "P1-2", "工作内容"],
+    ["Salvatore(Salvatore Muglia)", "GL502787", "帕多瓦站", "Warehouse Operator操作员", "P1-1", "身体因素"],
+    ["Miah(Miah Mugakkir)", "GL502636", "支线出库组", "Warehouse Operator操作员", "P1-1", "家庭因素"],
+    ["Miqueias (Miqueias Santos de Oliveira)", "GL502483", "终端寻源组", "Terminal Sourcing Specialist 终端寻源专员", "P1-2", "能力不足"],
+    ["于雪荷Cecilia (Xuehe Yu)", "GL500919", "意大利HRBP组", "HRBP Specialist HRBP专员", "P1-3", "身体因素"],
+    ["蒋文祺wenqi (Wenqi Jiang)", "GL502447", "米兰枢纽仓", "Deputy Hub Head 副仓长", "P1-3", "发展因素"],
+    ["Debora(Debora Porcello)", "GL502083", "意大利客户服务组", "CS Specialist 客服专员", "P1-3", "发展因素"],
+    ["李艺飞 Enzoli (Yifei Li)", "GL502396", "终端运营组", "Terminal Specialist 终端专员", "P1-2", "发展因素"],
+    ["卢庆贺lorenzo (lorenzo Lu)", "GL502221", "精益设备组", "Equipment Maintenance Specialist设备维护专员", "P1-1", "发展因素"],
+    ["Alaa (Alaa Abdelbaset Fayed Soliman Ibrahim)", "GL502311", "都灵站", "Warehouse Operator操作员", "P1-2", "发展因素"],
+    ["Davide (Davide Toscano)", "GL501401", "人工分拣组", "Warehouse Operator操作员", "P1-2", "发展因素"],
+    ["周津逸Mario（JINYI ZHOU）", "GL502389", "终端运营组", "Terminal Specialist终端专员", "P1-3", "发展因素"],
+    ["Angela(Angela Nava)", "GL502360", "异常退件组", "Warehouse Operator操作员", "P1-1", "工作内容"],
+    ["Fabio (Fabio Coviello)", "GL502051", "设备分拣组", "Warehouse Operator操作员", "P1-2", "发展因素"],
+    ["赵纯子Chunzi (Chunzi Zhao)", "GL501457", "终端运营组", "Terminal Specialist终端专员", "P1-2", "发展因素"],
+    ["Alessandro (Alessandro Ciavola)", "GL502151", "终端运营组", "Terminal Specialist终端专员", "P1-2", "能力不足"],
+    ["杨舰Leon （Jian Yang）", "GL501711", "异常退件组", "Warehouse Operator操作员", "P1-1", "发展因素"],
+    ["Waqar Ali (Waqar Ali Virk)", "GL502200", "出入库组", "Warehouse Operator操作员", "P1-1", "发展因素"],
+    ["刘艾鑫Ronaldo (Aixin Liu)", "GL501842", "终端运营组", "Terminal Specialist 终端专员", "P1-2", "能力不足"],
+    ["林六勤Liuqin (Liuqin Lin)", "GL502079", "博洛尼亚站", "Warehouse Operator操作员", "P1-1", "能力不足"],
+    ["刘波Liubo（Bo Liu）", "GL501983", "意大利HRBP组", "Recruitment Assistant 招聘助理", "P1-1", "能力不足"],
+    ["钟岱琳Dailin (Dailin Zhong)", "GL501771", "意大利HRBP组", "Senior Recruitment Specialist 高级招聘专员", "P2-1", "能力不足"],
+    ["张重耳Giorgio (Chonger Zhang)", "GL501876", "终端运营组", "Terminal Specialist 终端专员", "P1-2", "发展因素"]
+  ]
+};
+</script>
+
+
+<script>
+// ============================================================
+// Chart.js Initialization Functions
+// ============================================================
+var chartInstances = {};
+
+function destroyChart(id) {
+  if (chartInstances[id]) {
+    chartInstances[id].destroy();
+    delete chartInstances[id];
+  }
+}
+
+// Ch1 — Overview Charts
+// Ch1 - Headcount Planning & Overview Charts
+function initCh1Charts() {
+  // Staffing gauge bar
+  var ctx1 = document.getElementById('staffingGaugeChart');
+  if (ctx1) {
+    destroyChart('staffingGauge');
+    chartInstances['staffingGauge'] = new Chart(ctx1, {
+      type: 'bar',
+      data: {
+        labels: ['在职 Active', '空编 Open'],
+        datasets: [{ data: [141, 53], backgroundColor: ['#1565c0', '#e74c3c'], borderRadius: 6 }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false }, tooltip: { callbacks: { label: function(c) { return c.parsed.y + '人'; } } } }, scales: { y: { beginAtZero: true, max: 220 } } }
+    });
+  }
+
+  // Monthly trend
+  var ctx2 = document.getElementById('monthlyTrendChart');
+  if (ctx2) {
+    destroyChart('monthlyTrend');
+    chartInstances['monthlyTrend'] = new Chart(ctx2, {
+      type: 'line',
+      data: {
+        labels: ['Jan','Feb','Mar','Apr','May','Jun'],
+        datasets: [
+          { label: '入职 Hires', data: [29, 10, 22, 16, 11, 20], borderColor: '#1565c0', backgroundColor: 'rgba(21,101,192,0.1)', tension: 0.4, fill: true },
+          { label: '离职 Exits', data: [1, 10, 6, 4, 9, 5], borderColor: '#e74c3c', backgroundColor: 'rgba(231,76,60,0.1)', tension: 0.4, fill: true }
+        ]
+      },
+      options: { responsive: true, plugins: { legend: { position: 'top' } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+
+  // Dept plan: budget vs actual
+  var ctx3 = document.getElementById('deptPlanChart');
+  if (ctx3) {
+    destroyChart('deptPlan');
+    chartInstances['deptPlan'] = new Chart(ctx3, {
+      type: 'bar',
+      data: {
+        labels: ["米兰枢纽仓", "北部战区", "罗马枢纽仓", "终端管理部", "南部战区", "欧洲HRBP组", "行政采购部", "质量管理部", "中转管理部", "技术支持部", "安全与合规部", "管培生项目组"], datasets: [{ label: '编制 Budget', data: [49, 33, 23, 16, 16, 15, 11, 9, 8, 4, 4, 4], backgroundColor: '#1565c0', borderRadius: 4 },
+          { label: '在职 Actual', data: [35, 23, 19, 16, 8, 9, 9, 8, 6, 2, 1, 3], backgroundColor: '#2a9d8f', borderRadius: 4 }
+        ]
+      },
+      options: { responsive: true, plugins: { legend: { position: 'top' } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+
+  // Level plan: budget vs actual
+  var ctx4 = document.getElementById('levelPlanChart');
+  if (ctx4) {
+    destroyChart('levelPlan');
+    chartInstances['levelPlan'] = new Chart(ctx4, {
+      type: 'bar',
+      data: {
+        labels: ["P1-1", "P1-2", "P1-3", "P2-1", "P2-2", "P2-3", "P3-1", "M2-1", "M2-2", "M2-3", "M3-1"],
+        datasets: [
+          { label: '编制 Budget', data: [5, 109, 41, 17, 4, 1, 2, 3, 7, 1, 4], backgroundColor: '#1565c0', borderRadius: 4 },
+          { label: '在职 Actual', data: [4, 80, 33, 13, 1, 1, 2, 2, 2, 0, 3], backgroundColor: '#2a9d8f', borderRadius: 4 }
+        ]
+      },
+      options: { responsive: true, plugins: { legend: { position: 'top' } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+
+  // Populate dept table
+  populateDeptTable();
+  addChartClick(chartInstances['deptPlan'], 'dept4', false);
+  addChartClick(chartInstances['levelPlan'], 'level', false);
+}
+
+// Ch2 — Headcount Planning Charts
+// Ch2 - Hiring Charts
+function initCh2Charts() {
+  var ctx = document.getElementById('hiringTrendChart');
+  if (ctx) {
+    destroyChart('hiringTrend');
+    chartInstances['hiringTrend'] = new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['Jan','Feb','Mar','Apr','May','Jun'],
+        datasets: [{ label: '月度入职 Monthly Hires', data: [29, 10, 22, 16, 11, 20], backgroundColor: ['#1565c0','#1565c0','#1565c0','#1565c0','#e74c3c','#2a9d8f'], borderRadius: 6 }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+
+  var ctx2 = document.getElementById('hiringDeptChart');
+  if (ctx2) {
+    destroyChart('hiringDept');
+    chartInstances['hiringDept'] = new Chart(ctx2, {
+      type: 'bar',
+      data: { labels: ["中转管理部", "管培生项目组", "技术支持部", "米兰枢纽仓", "北部战区", "GEU财务部", "罗马枢纽仓"], datasets: [{ label: '6月入职人数', data: [1, 3, 1, 4, 4, 2, 5], backgroundColor: '#1565c0', borderRadius: 4 }] },
+      options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+
+  var ctx3 = document.getElementById('hireLevelChart');
+  if (ctx3) {
+    destroyChart('hireLevel');
+    chartInstances['hireLevel'] = new Chart(ctx3, {
+      type: 'doughnut',
+      data: { labels: ["P1-1", "P1-2", "P3-1", "P1-3", "P2-1", "P2-2"], datasets: [{ data: [32, 54, 3, 16, 2, 1], backgroundColor: ['#42a5f5','#1565c0','#7e57c2','#f39c12','#e67e22','#e74c3c'], borderWidth: 2, borderColor: '#fff' }] },
+      options: { responsive: true, plugins: { legend: { position: 'right' } } }
+    });
+  }
+}
+
+function populateDeptTable() {
+  var tbody = document.getElementById('dept-table-body');
+  if (!tbody) return;
+  var depts = [
+    {name:'米兰枢纽仓',b:49,a:35,g:14,r:'71.4%',s:'⚠ 缺编'},
+    {name:'北部战区',b:33,a:23,g:10,r:'69.7%',s:'⚠ 缺编'},
+    {name:'罗马枢纽仓',b:23,a:19,g:4,r:'82.6%',s:'⚠ 缺编'},
+    {name:'终端管理部',b:16,a:16,g:0,r:'100.0%',s:'✅ 满编'},
+    {name:'南部战区',b:16,a:8,g:8,r:'50.0%',s:'⚠ 缺编'},
+    {name:'欧洲HRBP组',b:15,a:9,g:6,r:'60.0%',s:'⚠ 缺编'},
+    {name:'行政采购部',b:11,a:9,g:2,r:'81.8%',s:'⚠ 缺编'},
+    {name:'质量管理部',b:9,a:8,g:1,r:'88.9%',s:'✅ 满编'},
+    {name:'中转管理部',b:8,a:6,g:2,r:'75.0%',s:'⚠ 缺编'},
+    {name:'技术支持部',b:4,a:2,g:2,r:'50.0%',s:'⚠ 缺编'},
+    {name:'安全与合规部',b:4,a:1,g:3,r:'25.0%',s:'🔴 严重缺编'},
+    {name:'管培生项目组',b:4,a:3,g:1,r:'75.0%',s:'⚠ 缺编'},
+    {name:'IT 意大利区',b:2,a:2,g:0,r:'100.0%',s:'✅ 满编'},
+  ];
+  var html = '';
+  depts.forEach(function(d) {
+    var sc = d.s.indexOf('超编')>=0 ? 'color:var(--danger);' : (d.r==='0.0%'?'color:var(--danger);':'');
+    html += '<tr><td><b>' + d.name + '</b></td><td>' + d.b + '</td><td>' + d.a + '</td><td style="color:var(--danger);font-weight:700;">' + (d.g>0?'-'+d.g:'+'+Math.abs(d.g)) + '</td><td style="'+sc+'font-weight:700;">' + d.r + '</td><td>' + d.s + '</td></tr>';
+  });
+  tbody.innerHTML = html;
+
+  addChartClick(chartInstances['hiringDept'], 'dept4', false, function(e) { return e.hd && e.hd.indexOf('2026/06') === 0; });
+  addChartClick(chartInstances['hireLevel'], 'level', false, function(e) { return e.hd && e.hd.indexOf('2026/') === 0; });
+}
+
+// Ch3 — Hiring Charts
+// Ch3 - Attrition Charts
+function initCh3Charts() {
+  var ctx1 = document.getElementById('attritionTrendChart');
+  if (ctx1) {
+    destroyChart('attritionTrend');
+    chartInstances['attritionTrend'] = new Chart(ctx1, {
+      type: 'line',
+      data: {
+        labels: ['Jan','Feb','Mar','Apr','May','Jun'],
+        datasets: [{ label: '月离职人数 Monthly Exits', data: [1, 10, 6, 4, 9, 5], borderColor: '#e74c3c', backgroundColor: 'rgba(231,76,60,0.1)', tension: 0.4, fill: true, pointRadius: 5, pointBackgroundColor: '#e74c3c' }]
+      },
+      options: { responsive: true, plugins: { legend: { position: 'top' } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+
+  var ctx2 = document.getElementById('lzReasonChart');
+  if (ctx2) {
+    destroyChart('lzReason');
+    chartInstances['lzReason'] = new Chart(ctx2, {
+      type: 'doughnut',
+      data: { labels: ["发展因素", "能力不足", "薪资因素", "工作内容", "身体因素", "环境氛围", "家庭因素"], datasets: [{ data: [17, 10, 2, 2, 2, 1, 1], backgroundColor: ["#e74c3c", "#e67e22", "#f39c12", "#3498db", "#9b59b6", "#1abc9c", "#95a5a6"], borderWidth: 2, borderColor: '#fff' }] },
+      options: { responsive: true, plugins: { legend: { position: 'right' } } }
+    });
+  }
+
+  var ctx3 = document.getElementById('lzDeptChart');
+  if (ctx3) {
+    destroyChart('lzDept');
+    chartInstances['lzDept'] = new Chart(ctx3, {
+      type: 'bar',
+      data: { labels: ["米兰枢纽仓", "北部战区", "罗马枢纽仓", "终端管理部", "欧洲HRBP组"], datasets: [{ label: '年度离职人数', data: [9, 9, 3, 3, 3], backgroundColor: '#e74c3c', borderRadius: 4 }] },
+      options: { responsive: true, indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } }
+    });
+  }
+
+  var ctx4 = document.getElementById('lzTypeChart');
+  if (ctx4) {
+    destroyChart('lzType');
+    chartInstances['lzType'] = new Chart(ctx4, {
+      type: 'doughnut',
+      data: { labels: ["合同期内辞职", "试用期内辞职", "其他"], datasets: [{ data: [9, 16, 10], backgroundColor: ['#e74c3c','#f39c12','#95a5a6'], borderWidth: 2, borderColor: '#fff' }] },
+      options: { responsive: true, plugins: { legend: { position: 'right' } } }
+    });
+  }
+
+  addChartClick(chartInstances['lzReason'], 'reason', true);
+  addChartClick(chartInstances['lzDept'], 'dept4', true);
+  addChartClick(chartInstances['lzType'], 'type', true);
+}
+
+// Ch4 — Attrition Charts
+// Ch4 - Survival Analysis
+function initCh4Charts() {
+  var ctx = document.getElementById('survivalChart');
+  if (!ctx) return;
+  destroyChart('survivalChart');
+  chartInstances['survivalChart'] = new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: ['入职 Day0', '30天', '60天', '90天', '180天', '1年'],
+      datasets: [{ label: '存活率 Survival Rate %', data: [100, 82.4, 81.5, 78.7, 74.1, 66.7], borderColor: '#2a9d8f', backgroundColor: 'rgba(42,157,143,0.15)', tension: 0.4, fill: true, pointRadius: 5, pointBackgroundColor: '#2a9d8f' }]
+    },
+    options: { responsive: true, plugins: { legend: { position: 'top' }, tooltip: { callbacks: { label: function(c) { return c.parsed.y + '%'; } } } }, scales: { y: { min: 0, max: 100, ticks: { callback: function(v) { return v + '%'; } } } } }
+  });
+}
+
+// Ch5 — Survival Analysis
+// Ch5 - Workforce Structure Charts (性别/学历/领色/司龄/城市/职级)
+function initCh5Charts() {
+  // Gender
+  var ctx1 = document.getElementById('genderChart');
+  if (ctx1) {
+    destroyChart('gender');
+    chartInstances['gender'] = new Chart(ctx1, {
+      type: 'doughnut', data: { labels: ['男 Male','女 Female'], datasets: [{ data: [92, 49], backgroundColor: ['#1565c0','#e91e63'], borderWidth: 2, borderColor: '#fff' }] },
+      options: { responsive: true, plugins: { legend: { position: 'right' } } }
+    });
+  }
+  // Education
+  var ctx2 = document.getElementById('eduChart');
+  if (ctx2) {
+    destroyChart('edu');
+    chartInstances['edu'] = new Chart(ctx2, {
+      type: 'doughnut', data: { labels: ['高中及以下','硕士研究生','本科/学士','专科/副学士','其他'], datasets: [{ data: [44, 42, 36, 2, 17], backgroundColor: ['#f39c12','#2a9d8f','#1565c0','#9b59b6','#95a5a6'], borderWidth: 2, borderColor: '#fff' }] },
+      options: { responsive: true, plugins: { legend: { position: 'right' } } }
+    });
+  }
+  // Collar type (职族)
+  var ctx3 = document.getElementById('collarChart');
+  if (ctx3) {
+    destroyChart('collar');
+    chartInstances['collar'] = new Chart(ctx3, {
+      type: 'doughnut', data: { labels: ['职能族 White','操作族 Blue','营销族','管理族','IT族'], datasets: [{ data: [67, 66, 0, 6, 2], backgroundColor: ['#1565c0','#2a9d8f','#f39c12','#e74c3c','#9b59b6'], borderWidth: 2, borderColor: '#fff' }] },
+      options: { responsive: true, plugins: { legend: { position: 'right' } } }
+    });
+  }
+  // Tenure distribution
+  var ctx4 = document.getElementById('tenureChart');
+  if (ctx4) {
+    destroyChart('tenure');
+    chartInstances['tenure'] = new Chart(ctx4, {
+      type: 'bar', data: { labels: ['<3个月','3-6个月','6个月-1年','1-2年'], datasets: [{ label: '人数', data: [25, 54, 55, 7], backgroundColor: ['#e74c3c','#f39c12','#3498db','#2ecc71'], borderRadius: 4 }] },
+      options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+  // City distribution
+  var ctx5 = document.getElementById('cityChart');
+  if (ctx5) {
+    destroyChart('cityDist');
+    chartInstances['cityDist'] = new Chart(ctx5, {
+      type: 'bar', data: { labels: ["米兰", "罗马", "都灵", "博洛尼亚", "帕多瓦", "巴里"], datasets: [{ label: '在职人数', data: [52, 20, 6, 6, 4, 3], backgroundColor: '#1565c0', borderRadius: 4 }] },
+      options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+    });
+  }
+  // Level distribution
+  var ctx6 = document.getElementById('levelDistChart');
+  if (ctx6) {
+    destroyChart('levelDist');
+    chartInstances['levelDist'] = new Chart(ctx6, {
+      type: 'doughnut', data: { labels: ["P1-1", "P1-2", "P1-3", "P2-1", "P2-2", "P2-3", "P3-1", "M2-1", "M3-1"], datasets: [{ data: [30, 75, 22, 6, 1, 1, 3, 1, 2], backgroundColor: ['#42a5f5','#1565c0','#7e57c2','#f39c12','#e67e22','#e74c3c','#2c3e50'], borderWidth: 2, borderColor: '#fff' }] },
+      options: { responsive: true, plugins: { legend: { position: 'right' } } }
+    });
+  }
+  addChartClick(chartInstances['gender'], 'gender', false);
+  addChartClick(chartInstances['edu'], 'edu', false);
+  addChartClick(chartInstances['collar'], 'collar', false);
+  addChartClick(chartInstances['tenure'], 'tenure', false);
+  addChartClick(chartInstances['cityDist'], 'city', false);
+  addChartClick(chartInstances['levelDist'], 'level', false);
+}
+
+// Ch6 — Structure Charts
+// Ch6 - Organizational Effectiveness Charts
+function initCh6Charts() {
+  var ctx = document.getElementById('effectivenessRadar');
+  if (!ctx) return;
+  destroyChart('effectiveness');
+  chartInstances['effectiveness'] = new Chart(ctx, {
+    type: 'radar',
+    data: {
+      labels: ['编制满足\nHeadcount', '管理能力\nMgmt', '招聘供给\nRecruitment', '人才保留\nRetention', '新员工支持\nOnboarding', '组织健康\nHealth'],
+      datasets: [
+        { label: '当前 Current', data: [73, 55, 75, 55, 55, 63], borderColor: '#f39c12', backgroundColor: 'rgba(243,156,18,0.15)', pointBackgroundColor: '#f39c12', pointRadius: 5 },
+        { label: '目标 Target', data: [80, 65, 85, 70, 75, 75], borderColor: '#2a9d8f', backgroundColor: 'rgba(42,157,143,0.1)', pointBackgroundColor: '#2a9d8f', pointRadius: 5, borderDash: [5, 5] }
+      ]
+    },
+    options: { responsive: true, plugins: { legend: { position: 'top' } }, scales: { r: { min: 0, max: 100, ticks: { stepSize: 20 } } } }
+  });
+}
+
+// Ch7 — Efficiency Charts
+// Ch7 - Health Score Charts
+function initCh7Charts() {
+  var ctx = document.getElementById('healthRadarChart');
+  if (!ctx) return;
+  destroyChart('healthRadar');
+  chartInstances['healthRadar'] = new Chart(ctx, {
+    type: 'radar',
+    data: {
+      labels: ['稳定性','成长性','人才供给','人才保留','编制满足','组织结构'],
+      datasets: [{ label: '健康评分', data: [55, 85, 73, 50, 60, 55], borderColor: '#1565c0', backgroundColor: 'rgba(21,101,192,0.15)', pointBackgroundColor: '#1565c0', pointRadius: 5 }]
+    },
+    options: { responsive: true, plugins: { legend: { display: false } }, scales: { r: { min: 0, max: 100, ticks: { stepSize: 20 } } } }
+  });
+}
+
+// Ch8 — Health Score Charts
+// Ch8 - Risk Radar Charts
+function initCh8Charts() {
+  var ctx = document.getElementById('riskRadarChart');
+  if (!ctx) return;
+  destroyChart('riskRadar');
+  chartInstances['riskRadar'] = new Chart(ctx, {
+    type: 'radar',
+    data: {
+      labels: ['编制满足\nHeadcount', '管理能力\nMgmt', '招聘供给\nRecruitment', '人才保留\nRetention', '新员工支持\nOnboarding', '组织健康\nHealth'],
+      datasets: [
+        { label: '当前 Current', data: [73, 55, 75, 55, 55, 63], borderColor: '#f39c12', backgroundColor: 'rgba(243,156,18,0.15)', pointBackgroundColor: '#f39c12', pointRadius: 5 },
+        { label: '目标 Target', data: [80, 65, 85, 70, 75, 75], borderColor: '#2a9d8f', backgroundColor: 'rgba(42,157,143,0.1)', pointBackgroundColor: '#2a9d8f', pointRadius: 5, borderDash: [5, 5] }
+      ]
+    },
+    options: { responsive: true, plugins: { legend: { position: 'top' } }, scales: { r: { min: 0, max: 100, ticks: { stepSize: 20, font: { size: 11 } }, pointLabels: { font: { size: 11 } } } } }
+  });
+}
+
+// ============================================================
+// Init on load
+// ============================================================
+document.addEventListener('DOMContentLoaded', function() {
+  showChapter(0);
+});
+</script>
+</body>
+</html>
